@@ -12,7 +12,7 @@
 
 ## Katalyse target adoption
 
-Refactor native Keen Konnect at the source: Konstruct owns high-level project/team/task coordination, Stockage owns resource lifecycle and capture receipt, Kompendio owns platform-level references and assessment. EkoH contextual scores and visibility remain with EkoH; Smart Vote remains separate advisory deliberation. Katalyse displays a minimized projection and deep links; it never writes scores directly, duplicates direct messaging, or issues project membership. Project launch requires current verified context; owner revocation stops subsequent reads/effects. Test no access from guessed project ID, removed membership, private rating or inaccessible source.
+Preserve native Keen Konnect at the source; consume its existing interfaces and propose only justified missing integration contracts: Konstruct owns high-level project/team/task coordination, Stockage owns resource lifecycle and capture receipt, Kompendio owns platform-level references and assessment. EkoH contextual scores and visibility remain with EkoH; Smart Vote remains separate advisory deliberation. Katalyse displays a minimized projection and deep links; it never writes scores directly, duplicates direct messaging, or issues project membership. Project launch requires current verified context; owner revocation stops subsequent reads/effects. Test no access from guessed project ID, removed membership, private rating or inaccessible source.
 
 ## Required owner packet
 

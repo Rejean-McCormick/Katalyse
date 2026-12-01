@@ -8,6 +8,7 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.staticfiles import StaticFiles
 from fastapi.openapi.utils import get_openapi
 from .workbench_api import install_workbench
+from .loop_api import install_loop
 from .integrations.ik import catalog as ik_catalog
 from .catalog import ROOT,OPENAPI,CATALOG,SCHEMAS,ENTITIES
 from .security import authenticate,Fault
@@ -17,14 +18,14 @@ from .projections import install_projection_routes
 
 def create_app(service=None):
     service=service or Service()
-    app=FastAPI(title='Katalyse',version='0.2.0',docs_url='/api/docs',openapi_url='/api/openapi.json')
+    app=FastAPI(title='Katalyse',version='0.3.0',docs_url='/api/docs',openapi_url='/api/openapi.json')
     app.state.service=service
     def full_openapi():
         if app.openapi_schema:return app.openapi_schema
         # Original contract paths are mounted at /api/v1; workbench paths are concrete.
         native=copy.deepcopy(OPENAPI);native['servers']=[{'url':'/'}];native['paths']={'/api/v1'+k:v for k,v in native['paths'].items()}
-        actual=get_openapi(title='Katalyse',version='0.2.0',routes=[r for r in app.routes if getattr(r,'path','').startswith(('/api/workbench/v1','/api/integrations/v1'))])
-        native['paths'].update(actual['paths']);native['components']['schemas'].update(actual.get('components',{}).get('schemas',{}));native['info']['version']='0.2.0'
+        actual=get_openapi(title='Katalyse',version='0.3.0',routes=[r for r in app.routes if getattr(r,'path','').startswith(('/api/workbench/v1','/api/integrations/v1'))])
+        native['paths'].update(actual['paths']);native['components']['schemas'].update(actual.get('components',{}).get('schemas',{}));native['info']['version']='0.3.0'
         native['components'].setdefault('securitySchemes',{})['bearerAuth']={'type':'http','scheme':'bearer'};native['security']=[{'bearerAuth':[]}]
         app.openapi_schema=native;return native
     app.openapi=full_openapi
@@ -91,6 +92,7 @@ def create_app(service=None):
     @app.get('/api/integrations/v1/ik-profiles')
     def ik_profiles(request:Request):authenticate(request.headers.get('authorization'));return ik_catalog()
     install_workbench(app,service)
+    install_loop(app,service)
     install_demo_routes(app,service)
     install_projection_routes(app,service)
     app.mount('/static',StaticFiles(directory=ROOT/'frontend'),name='static')

@@ -1,4 +1,6 @@
-# Katalyse 0.2.0 — Specialized Workbench
+# Katalyse 0.3.0 — Recursive Knowledge Return Workbench
+
+**2026-11-30 — Stable core / recursive return loop:** Keen Konnect remains unchanged as the canonical collaborative core. Katalyse consumes authorized context, performs iterative specialized work, and prepares simplified, structured, evidence-linked results for Konstruct, Stockage and Kompendio. No structural refactor is required. Only explicitly justified missing integration interfaces may be added by their owners. See `docs/foundations/KNOWLEDGE_RETURN_LOOP.md` (repository-relative).
 
 **From distributed knowledge to collective capability.**
 
@@ -73,3 +75,7 @@ pytest -q
 node --check frontend/app.js
 node --check frontend/workbench.js
 ```
+
+## Knowledge loop
+
+Open **Knowledge loop** in the default UI after creating a workspace. Start an intention, use the Studios, select evidence IDs, prepare destination proposals, sign in as the independent reviewer, review the exact digest and download the JSON return candidate. It is not dispatched to Keen Konnect. Use the reviewed cycle ID to start a successor. [Canonical loop specification](docs/foundations/KNOWLEDGE_RETURN_LOOP.md).

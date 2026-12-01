@@ -1,5 +1,7 @@
 # 03 — Architecture and authoritative ownership
 
+**2026-11-30 — Stable core / recursive return loop:** Keen Konnect remains unchanged as the canonical collaborative core. Katalyse consumes authorized context, performs iterative specialized work, and prepares simplified, structured, evidence-linked results for Konstruct, Stockage and Kompendio. No structural refactor is required. Only explicitly justified missing integration interfaces may be added by their owners. See `docs/foundations/KNOWLEDGE_RETURN_LOOP.md` (repository-relative).
+
 ```mermaid
 flowchart TD
   U[User / institution] --> K[Konnaxion: Keen Konnect administration]

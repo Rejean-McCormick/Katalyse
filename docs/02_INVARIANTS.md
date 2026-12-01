@@ -1,5 +1,7 @@
 # 02 — Normative invariants
 
+**2026-11-30 — Stable core / recursive return loop:** Keen Konnect remains unchanged as the canonical collaborative core. Katalyse consumes authorized context, performs iterative specialized work, and prepares simplified, structured, evidence-linked results for Konstruct, Stockage and Kompendio. No structural refactor is required. Only explicitly justified missing integration interfaces may be added by their owners. See `docs/foundations/KNOWLEDGE_RETURN_LOOP.md` (repository-relative).
+
 MUST denotes a release requirement; SHOULD denotes a default requiring an explicit justified exception. The following invariants are local to Katalyse and inherit upstream constraints without changing them.
 
 | ID | Invariant | Enforcing consequence |

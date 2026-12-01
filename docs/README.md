@@ -1,5 +1,7 @@
 # Katalyse — canonical product documentation
 
+**2026-11-30 — Stable core / recursive return loop:** Keen Konnect remains unchanged as the canonical collaborative core. Katalyse consumes authorized context, performs iterative specialized work, and prepares simplified, structured, evidence-linked results for Konstruct, Stockage and Kompendio. No structural refactor is required. Only explicitly justified missing integration interfaces may be added by their owners. See `docs/foundations/KNOWLEDGE_RETURN_LOOP.md` (repository-relative).
+
 **Target system specification · 2.0 · English · 2026-11-30**
 
 Katalyse is the rich collaborative research, engineering and innovation environment that complements Keen Konnect within Konnaxion. It turns a coordinated project into an executable, evidence-producing, reproducible body of work. Kintsugi is the ecosystem-wide practice of assembling open-source technologies and corpora; it is not a product, service or repository.
@@ -57,3 +59,7 @@ This update supersedes abbreviated domain and API definitions in the original 1.
 
 
 [Documentation validation](qualification/DOCUMENTATION_VALIDATION.md) records checks executed on the artifact, not software qualification.
+
+## User-decided architecture update — v0.3.0
+
+[Recursive knowledge return loop](foundations/KNOWLEDGE_RETURN_LOOP.md) takes precedence over older statements about upstream refactoring or unidirectional integration. Existing v2.0 specifications remain in force where consistent.

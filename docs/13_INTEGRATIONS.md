@@ -1,5 +1,7 @@
 # 13 — Inter-repository integration and owner adoption
 
+**2026-11-30 — Stable core / recursive return loop:** Keen Konnect remains unchanged as the canonical collaborative core. Katalyse consumes authorized context, performs iterative specialized work, and prepares simplified, structured, evidence-linked results for Konstruct, Stockage and Kompendio. No structural refactor is required. Only explicitly justified missing integration interfaces may be added by their owners. See `docs/foundations/KNOWLEDGE_RETURN_LOOP.md` (repository-relative).
+
 Katalyse consumes owner contracts; it cannot declare a new upstream interface merely by documenting a desired operation. Every production binding requires a named owner, pinned profile/schema/version and digest, authenticated transport, scopes, obligations, failure semantics and bilateral qualification. Local ports below specify intent only. The current source baseline is documented in [sources](20_SOURCES_AND_ADOPTION.md).
 
 | Owner | Required capability / local port | Failure behavior |
@@ -38,7 +40,7 @@ For each direction, record purpose, owner repo and commit, schema/profile IDs an
 | Repo | Change when adopting target |
 |---|---|
 | Katalyse | One new canonical product repo, docs, native tests, manifests and integration adapters |
-| Konnaxion | Greenfield Keen Konnect refactor, stable owner services, project launch and contextual work projection |
+| Konnaxion | Preserve stable Keen Konnect core; consume existing owner services and adopt only necessary context/return interfaces |
 | Konnaxion Worlds | Keep Keen Konnect World-scoped; explicit external Katalyse context and isolation tests; no extraction of Keen Konnect tables |
 | kOA Digital Ecosystem | C0 inventory, authority/contract maps, OIDC profile, ports, product registration |
 | Interaction Kernel | Only genuinely required owner-approved profiles/adapters; no generic CRUD bus |

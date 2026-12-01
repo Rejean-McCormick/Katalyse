@@ -1,5 +1,7 @@
 # 01 — Product and scope
 
+**2026-11-30 — Stable core / recursive return loop:** Keen Konnect remains unchanged as the canonical collaborative core. Katalyse consumes authorized context, performs iterative specialized work, and prepares simplified, structured, evidence-linked results for Konstruct, Stockage and Kompendio. No structural refactor is required. Only explicitly justified missing integration interfaces may be added by their owners. See `docs/foundations/KNOWLEDGE_RETURN_LOOP.md` (repository-relative).
+
 Katalyse is an integrated workbench for teams developing scientific knowledge, engineered systems, prototypes and reusable production capabilities. It complements Keen Konnect in the same way that specialized environments complement the foundational coordination modules of Konnaxion. The user enters with a project context, performs specialized work, captures the results, and hands the results back to the shared project in a reproducible form.
 
 ## Product identity

@@ -1,4 +1,6 @@
-# Implementation status — v0.2.0
+# Implementation status — v0.3.0 (v0.2 baseline retained below)
+
+**2026-11-30 — Stable core / recursive return loop:** Keen Konnect remains unchanged as the canonical collaborative core. Katalyse consumes authorized context, performs iterative specialized work, and prepares simplified, structured, evidence-linked results for Konstruct, Stockage and Kompendio. No structural refactor is required. Only explicitly justified missing integration interfaces may be added by their owners. See `docs/foundations/KNOWLEDGE_RETURN_LOOP.md` (repository-relative).
 
 ## Delivered
 
@@ -34,3 +36,7 @@ The supplied IK snapshot contributes 14 exact versioned profile records and sche
 39 local pytest cases passed in the build environment, including all 26 local tools, job processing with a real spawned process, idempotency, cancellation fencing, scope checks, native subject pinning, note history, corpus search, rights denial, pack digest verification and upstream source locks. Original smoke tests are retained. The two no-build JavaScript files pass `node --check`. No end-to-end browser, real PostgreSQL, Docker or live cross-repo tests were performed. npm install failed because registry DNS was unavailable; React has not been compiled. Public metadata connectors were checked against public API documentation and the disabled-path test only.
 
 This is a substantially expanded local workbench, not the completed target described in the v2.0 specification. It must not be declared production-ready. The original target documents are retained, with additive implementation notes; proposed native workbench routes are not upstream contracts.
+
+## v0.3.0 additive implementation
+
+Eight live cycle API routes, two durable tables, the default UI Knowledge loop, explicit disclosure review, evidence digests, independent local review, immutable history and successor links. 40 tests passed locally in SQLite. Deterministic draft generation from selected evidence metadata and numerical job outputs is implemented; no automated scientific interpretation. No live owner transport, automatic feedback, external receipt qualification or React client update. No Keen Konnect changes.

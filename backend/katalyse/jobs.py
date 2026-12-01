@@ -20,7 +20,7 @@ def environment():
     for n in ['numpy','scipy','networkx','fastapi','sqlalchemy']:
         try:packages[n]=importlib.metadata.version(n)
         except importlib.metadata.PackageNotFoundError:pass
-    return {'python':platform.python_version(),'platform':platform.system(),'packages':packages,'katalyse':'0.2.0'}
+    return {'python':platform.python_version(),'platform':platform.system(),'packages':packages,'katalyse':'0.3.0'}
 
 def validate_result(v):
     # Canonical JSON rejects NaN/Infinity and nonserializable values.
