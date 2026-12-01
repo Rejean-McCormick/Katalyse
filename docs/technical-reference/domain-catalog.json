@@ -1,0 +1,2168 @@
+[
+  {
+    "entity": "Study",
+    "studio": "research",
+    "collection": "studies",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "active",
+        "to": "completed"
+      },
+      {
+        "from": "active",
+        "to": "paused"
+      },
+      {
+        "from": "active",
+        "to": "withdrawn"
+      },
+      {
+        "from": "draft",
+        "to": "active"
+      },
+      {
+        "from": "draft",
+        "to": "withdrawn"
+      },
+      {
+        "from": "paused",
+        "to": "active"
+      },
+      {
+        "from": "paused",
+        "to": "withdrawn"
+      }
+    ],
+    "fields": [
+      {
+        "name": "question",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "objective",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "study_type",
+        "type": "enum(exploratory,observational,experimental,computational)",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "method_rationale",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "ethics_required",
+        "type": "bool",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "ethics_ref",
+        "type": "ref",
+        "optional": true,
+        "server_managed": true
+      }
+    ]
+  },
+  {
+    "entity": "Hypothesis",
+    "studio": "research",
+    "collection": "hypotheses",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "assessed",
+        "to": "superseded"
+      },
+      {
+        "from": "draft",
+        "to": "submitted"
+      },
+      {
+        "from": "submitted",
+        "to": "assessed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "study_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "statement",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "falsification_criteria",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "prior_evidence_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "Protocol",
+    "studio": "research",
+    "collection": "protocols",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "approved",
+        "to": "superseded"
+      },
+      {
+        "from": "approved",
+        "to": "withdrawn"
+      },
+      {
+        "from": "draft",
+        "to": "in_review"
+      },
+      {
+        "from": "in_review",
+        "to": "approved"
+      },
+      {
+        "from": "in_review",
+        "to": "rejected"
+      },
+      {
+        "from": "rejected",
+        "to": "draft"
+      }
+    ],
+    "fields": [
+      {
+        "name": "study_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "steps",
+        "type": "texts",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "controls",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "acceptance_criteria",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "resource_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "safety_constraints",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "analysis_rules",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "Claim",
+    "studio": "research",
+    "collection": "claims",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "assessed",
+        "to": "retracted"
+      },
+      {
+        "from": "assessed",
+        "to": "superseded"
+      },
+      {
+        "from": "draft",
+        "to": "submitted"
+      },
+      {
+        "from": "submitted",
+        "to": "assessed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "statement",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "scope_description",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "evidence_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "method_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "counterevidence_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "uncertainty",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "limitations",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "EngineeringDesign",
+    "studio": "engineering",
+    "collection": "designs",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "active",
+        "to": "completed"
+      },
+      {
+        "from": "active",
+        "to": "paused"
+      },
+      {
+        "from": "active",
+        "to": "withdrawn"
+      },
+      {
+        "from": "draft",
+        "to": "active"
+      },
+      {
+        "from": "draft",
+        "to": "withdrawn"
+      },
+      {
+        "from": "paused",
+        "to": "active"
+      },
+      {
+        "from": "paused",
+        "to": "withdrawn"
+      }
+    ],
+    "fields": [
+      {
+        "name": "purpose",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "design_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "requirement_baseline",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "configuration",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "interface_constraints",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "Requirement",
+    "studio": "engineering",
+    "collection": "requirements",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "approved",
+        "to": "superseded"
+      },
+      {
+        "from": "draft",
+        "to": "in_review"
+      },
+      {
+        "from": "in_review",
+        "to": "approved"
+      },
+      {
+        "from": "in_review",
+        "to": "rejected"
+      },
+      {
+        "from": "rejected",
+        "to": "draft"
+      }
+    ],
+    "fields": [
+      {
+        "name": "design_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "statement",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "rationale",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "acceptance_criterion",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "priority",
+        "type": "enum(must,should,could)",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "verification_method",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "VerificationCase",
+    "studio": "engineering",
+    "collection": "verification-cases",
+    "initial_state": "planned",
+    "transitions": [
+      {
+        "from": "planned",
+        "to": "running"
+      },
+      {
+        "from": "reported",
+        "to": "reviewed"
+      },
+      {
+        "from": "running",
+        "to": "aborted"
+      },
+      {
+        "from": "running",
+        "to": "reported"
+      }
+    ],
+    "fields": [
+      {
+        "name": "design_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "requirement_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "method",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "conditions",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "result",
+        "type": "enum(not_run,pass,fail,inconclusive)",
+        "optional": false,
+        "server_managed": true
+      },
+      {
+        "name": "evidence_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": true
+      }
+    ]
+  },
+  {
+    "entity": "DesignChange",
+    "studio": "engineering",
+    "collection": "design-changes",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "approved",
+        "to": "applied"
+      },
+      {
+        "from": "draft",
+        "to": "in_review"
+      },
+      {
+        "from": "in_review",
+        "to": "approved"
+      },
+      {
+        "from": "in_review",
+        "to": "rejected"
+      }
+    ],
+    "fields": [
+      {
+        "name": "design_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "from_revision",
+        "type": "int",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "proposed_change",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "impact_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "reason",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "Experiment",
+    "studio": "laboratory",
+    "collection": "experiments",
+    "initial_state": "planned",
+    "transitions": [
+      {
+        "from": "planned",
+        "to": "cancelled"
+      },
+      {
+        "from": "planned",
+        "to": "ready"
+      },
+      {
+        "from": "ready",
+        "to": "cancelled"
+      },
+      {
+        "from": "ready",
+        "to": "running"
+      },
+      {
+        "from": "running",
+        "to": "aborted"
+      },
+      {
+        "from": "running",
+        "to": "completed"
+      },
+      {
+        "from": "running",
+        "to": "failed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "protocol_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "protocol_revision",
+        "type": "int",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "operator_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "planned_start",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "planned_end",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "resource_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "safety_ref",
+        "type": "ref",
+        "optional": true,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "Observation",
+    "studio": "laboratory",
+    "collection": "observations",
+    "initial_state": "recorded",
+    "transitions": [
+      {
+        "from": "recorded",
+        "to": "superseded"
+      }
+    ],
+    "fields": [
+      {
+        "name": "experiment_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "observed_at",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "property",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "quantity",
+        "type": "number",
+        "optional": true,
+        "server_managed": false
+      },
+      {
+        "name": "unit",
+        "type": "text",
+        "optional": true,
+        "server_managed": false
+      },
+      {
+        "name": "uncertainty",
+        "type": "number",
+        "optional": true,
+        "server_managed": false
+      },
+      {
+        "name": "missing_reason",
+        "type": "text",
+        "optional": true,
+        "server_managed": false
+      },
+      {
+        "name": "instrument_ref",
+        "type": "ref",
+        "optional": true,
+        "server_managed": false
+      },
+      {
+        "name": "calibration_ref",
+        "type": "ref",
+        "optional": true,
+        "server_managed": false
+      },
+      {
+        "name": "source_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "corrects_id",
+        "type": "uuid",
+        "optional": true,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "SampleCustody",
+    "studio": "laboratory",
+    "collection": "sample-custody",
+    "initial_state": "recorded",
+    "transitions": [
+      {
+        "from": "recorded",
+        "to": "acknowledged"
+      },
+      {
+        "from": "recorded",
+        "to": "disputed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "experiment_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "sample_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "from_custodian",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "to_custodian",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "occurred_at",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "condition",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "Deviation",
+    "studio": "laboratory",
+    "collection": "deviations",
+    "initial_state": "reported",
+    "transitions": [
+      {
+        "from": "assessed",
+        "to": "closed"
+      },
+      {
+        "from": "reported",
+        "to": "assessed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "experiment_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "protocol_step",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "occurred_at",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "reason",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "impact",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "disposition",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "FabricationPlan",
+    "studio": "fabrication",
+    "collection": "fabrication-plans",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "approved",
+        "to": "superseded"
+      },
+      {
+        "from": "draft",
+        "to": "in_review"
+      },
+      {
+        "from": "in_review",
+        "to": "approved"
+      },
+      {
+        "from": "in_review",
+        "to": "rejected"
+      },
+      {
+        "from": "rejected",
+        "to": "draft"
+      }
+    ],
+    "fields": [
+      {
+        "name": "design_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "bom_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "operations",
+        "type": "texts",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "resource_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "checks",
+        "type": "texts",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "BuildRun",
+    "studio": "fabrication",
+    "collection": "builds",
+    "initial_state": "planned",
+    "transitions": [
+      {
+        "from": "planned",
+        "to": "cancelled"
+      },
+      {
+        "from": "planned",
+        "to": "ready"
+      },
+      {
+        "from": "ready",
+        "to": "cancelled"
+      },
+      {
+        "from": "ready",
+        "to": "running"
+      },
+      {
+        "from": "running",
+        "to": "aborted"
+      },
+      {
+        "from": "running",
+        "to": "completed"
+      },
+      {
+        "from": "running",
+        "to": "failed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "plan_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "plan_revision",
+        "type": "int",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "operator_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "material_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "process_records",
+        "type": "refs",
+        "optional": false,
+        "server_managed": true
+      },
+      {
+        "name": "inspection_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": true
+      }
+    ]
+  },
+  {
+    "entity": "Inspection",
+    "studio": "fabrication",
+    "collection": "inspections",
+    "initial_state": "recorded",
+    "transitions": [
+      {
+        "from": "recorded",
+        "to": "reviewed"
+      },
+      {
+        "from": "reviewed",
+        "to": "superseded"
+      }
+    ],
+    "fields": [
+      {
+        "name": "build_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "criterion",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "actual",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "result",
+        "type": "enum(pass,fail,inconclusive)",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "evidence_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "Substitution",
+    "studio": "fabrication",
+    "collection": "substitutions",
+    "initial_state": "proposed",
+    "transitions": [
+      {
+        "from": "approved",
+        "to": "applied"
+      },
+      {
+        "from": "proposed",
+        "to": "approved"
+      },
+      {
+        "from": "proposed",
+        "to": "rejected"
+      }
+    ],
+    "fields": [
+      {
+        "name": "build_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "original_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "replacement_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "rationale",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "evidence_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "AnalysisPlan",
+    "studio": "data",
+    "collection": "analysis-plans",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "approved",
+        "to": "superseded"
+      },
+      {
+        "from": "draft",
+        "to": "in_review"
+      },
+      {
+        "from": "in_review",
+        "to": "approved"
+      },
+      {
+        "from": "in_review",
+        "to": "rejected"
+      },
+      {
+        "from": "rejected",
+        "to": "draft"
+      }
+    ],
+    "fields": [
+      {
+        "name": "question_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "input_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "code_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "environment_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "parameters",
+        "type": "object",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "metric_definitions",
+        "type": "texts",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "reproducibility",
+        "type": "enum(logical,byte,best_effort,non_deterministic)",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "seed",
+        "type": "int",
+        "optional": true,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "ExecutionRun",
+    "studio": "data",
+    "collection": "runs",
+    "initial_state": "queued",
+    "transitions": [
+      {
+        "from": "admitted",
+        "to": "running"
+      },
+      {
+        "from": "admitted",
+        "to": "uncertain"
+      },
+      {
+        "from": "queued",
+        "to": "admitted"
+      },
+      {
+        "from": "queued",
+        "to": "cancelled"
+      },
+      {
+        "from": "running",
+        "to": "cancelled"
+      },
+      {
+        "from": "running",
+        "to": "failed"
+      },
+      {
+        "from": "running",
+        "to": "succeeded"
+      },
+      {
+        "from": "running",
+        "to": "uncertain"
+      },
+      {
+        "from": "uncertain",
+        "to": "cancelled"
+      },
+      {
+        "from": "uncertain",
+        "to": "failed"
+      },
+      {
+        "from": "uncertain",
+        "to": "succeeded"
+      }
+    ],
+    "fields": [
+      {
+        "name": "plan_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "plan_revision",
+        "type": "int",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "assembly_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "attempt",
+        "type": "int",
+        "optional": false,
+        "server_managed": true
+      },
+      {
+        "name": "cpu_seconds",
+        "type": "int",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "memory_bytes",
+        "type": "int",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "output_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": true
+      },
+      {
+        "name": "runner_receipt",
+        "type": "ref",
+        "optional": true,
+        "server_managed": true
+      }
+    ]
+  },
+  {
+    "entity": "RunComparison",
+    "studio": "data",
+    "collection": "run-comparisons",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "draft",
+        "to": "reported"
+      },
+      {
+        "from": "reported",
+        "to": "reviewed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "run_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "comparison_method",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "tolerance",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "findings",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "Review",
+    "studio": "validation",
+    "collection": "reviews",
+    "initial_state": "invited",
+    "transitions": [
+      {
+        "from": "accepted",
+        "to": "submitted"
+      },
+      {
+        "from": "accepted",
+        "to": "withdrawn"
+      },
+      {
+        "from": "invited",
+        "to": "accepted"
+      },
+      {
+        "from": "invited",
+        "to": "declined"
+      },
+      {
+        "from": "submitted",
+        "to": "finalized"
+      }
+    ],
+    "fields": [
+      {
+        "name": "subject_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "reviewer_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "conflict_declaration",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "criteria",
+        "type": "texts",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "findings",
+        "type": "text",
+        "optional": false,
+        "server_managed": true
+      },
+      {
+        "name": "recommendation",
+        "type": "enum(accept,revise,reject,inconclusive)",
+        "optional": false,
+        "server_managed": true
+      }
+    ]
+  },
+  {
+    "entity": "ReplicationAttempt",
+    "studio": "validation",
+    "collection": "replications",
+    "initial_state": "planned",
+    "transitions": [
+      {
+        "from": "in_progress",
+        "to": "reported"
+      },
+      {
+        "from": "planned",
+        "to": "in_progress"
+      },
+      {
+        "from": "reported",
+        "to": "reviewed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "original_release_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "method_relation",
+        "type": "enum(exact_replay,independent,adaptation)",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "context_description",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "comparison_plan",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "outcome",
+        "type": "text",
+        "optional": false,
+        "server_managed": true
+      },
+      {
+        "name": "evidence_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": true
+      }
+    ]
+  },
+  {
+    "entity": "ReproducibilityManifest",
+    "studio": "validation",
+    "collection": "manifests",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "draft",
+        "to": "sealed"
+      },
+      {
+        "from": "published",
+        "to": "retracted"
+      },
+      {
+        "from": "published",
+        "to": "superseded"
+      },
+      {
+        "from": "sealed",
+        "to": "submitted"
+      },
+      {
+        "from": "submitted",
+        "to": "denied"
+      },
+      {
+        "from": "submitted",
+        "to": "published"
+      }
+    ],
+    "fields": [
+      {
+        "name": "work_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "input_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "method_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "tool_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "output_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "review_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": true
+      },
+      {
+        "name": "rights",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "omissions",
+        "type": "texts",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "Dispute",
+    "studio": "validation",
+    "collection": "disputes",
+    "initial_state": "open",
+    "transitions": [
+      {
+        "from": "in_review",
+        "to": "inconclusive"
+      },
+      {
+        "from": "in_review",
+        "to": "resolved"
+      },
+      {
+        "from": "open",
+        "to": "in_review"
+      }
+    ],
+    "fields": [
+      {
+        "name": "subject_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "reason",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "counterevidence_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "disposition",
+        "type": "text",
+        "optional": false,
+        "server_managed": true
+      }
+    ]
+  },
+  {
+    "entity": "CorpusBinding",
+    "studio": "explorer",
+    "collection": "corpus-bindings",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "admitted",
+        "to": "retired"
+      },
+      {
+        "from": "admitted",
+        "to": "suspended"
+      },
+      {
+        "from": "draft",
+        "to": "in_review"
+      },
+      {
+        "from": "in_review",
+        "to": "admitted"
+      },
+      {
+        "from": "in_review",
+        "to": "rejected"
+      },
+      {
+        "from": "suspended",
+        "to": "admitted"
+      }
+    ],
+    "fields": [
+      {
+        "name": "source_platform_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "source_revision",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "license_evidence_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "retrieval_recipe",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "rights_profile",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "SearchSession",
+    "studio": "explorer",
+    "collection": "search-sessions",
+    "initial_state": "planned",
+    "transitions": [
+      {
+        "from": "planned",
+        "to": "cancelled"
+      },
+      {
+        "from": "planned",
+        "to": "running"
+      },
+      {
+        "from": "running",
+        "to": "complete"
+      },
+      {
+        "from": "running",
+        "to": "failed"
+      },
+      {
+        "from": "running",
+        "to": "partial"
+      }
+    ],
+    "fields": [
+      {
+        "name": "query",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "binding_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "max_results",
+        "type": "int",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "purpose",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "ContextBundle",
+    "studio": "explorer",
+    "collection": "context-bundles",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "draft",
+        "to": "reviewed"
+      },
+      {
+        "from": "reviewed",
+        "to": "draft"
+      },
+      {
+        "from": "reviewed",
+        "to": "sealed"
+      },
+      {
+        "from": "sealed",
+        "to": "withdrawn"
+      }
+    ],
+    "fields": [
+      {
+        "name": "search_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "selected_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "rights_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "coverage",
+        "type": "text",
+        "optional": false,
+        "server_managed": true
+      },
+      {
+        "name": "omissions",
+        "type": "texts",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "CitationCheck",
+    "studio": "explorer",
+    "collection": "citation-checks",
+    "initial_state": "recorded",
+    "transitions": [
+      {
+        "from": "recorded",
+        "to": "reviewed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "bundle_id",
+        "type": "uuid",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "claim",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "source_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "finding",
+        "type": "enum(supported,contradicted,unverifiable)",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "reason",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "ResourceOffer",
+    "studio": "exchange",
+    "collection": "resource-offers",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "draft",
+        "to": "published"
+      },
+      {
+        "from": "published",
+        "to": "retired"
+      },
+      {
+        "from": "published",
+        "to": "suspended"
+      },
+      {
+        "from": "suspended",
+        "to": "published"
+      }
+    ],
+    "fields": [
+      {
+        "name": "custodian_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "resource_type",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "capability",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "location",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "access_conditions",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "owner_schedule_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "AccessRequest",
+    "studio": "exchange",
+    "collection": "access-requests",
+    "initial_state": "requested",
+    "transitions": [
+      {
+        "from": "active",
+        "to": "ended"
+      },
+      {
+        "from": "approved",
+        "to": "reserved"
+      },
+      {
+        "from": "assessed",
+        "to": "approved"
+      },
+      {
+        "from": "assessed",
+        "to": "denied"
+      },
+      {
+        "from": "requested",
+        "to": "assessed"
+      },
+      {
+        "from": "reserved",
+        "to": "active"
+      },
+      {
+        "from": "reserved",
+        "to": "cancelled"
+      },
+      {
+        "from": "reserved",
+        "to": "expired"
+      }
+    ],
+    "fields": [
+      {
+        "name": "offer_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "purpose",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "requested_start",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "requested_end",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "constraints",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "decision_ref",
+        "type": "ref",
+        "optional": true,
+        "server_managed": true
+      },
+      {
+        "name": "reservation_ref",
+        "type": "ref",
+        "optional": true,
+        "server_managed": true
+      }
+    ]
+  },
+  {
+    "entity": "CooperationAgreementRef",
+    "studio": "exchange",
+    "collection": "agreement-refs",
+    "initial_state": "proposed",
+    "transitions": [
+      {
+        "from": "proposed",
+        "to": "verified"
+      },
+      {
+        "from": "verified",
+        "to": "expired"
+      },
+      {
+        "from": "verified",
+        "to": "revoked"
+      }
+    ],
+    "fields": [
+      {
+        "name": "party_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "signed_agreement_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "terms_version",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "valid_from",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "valid_until",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "authorized_scopes",
+        "type": "texts",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "CapabilityObservation",
+    "studio": "exchange",
+    "collection": "capability-observations",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "draft",
+        "to": "recorded"
+      },
+      {
+        "from": "recorded",
+        "to": "reviewed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "subject_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "function",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "dimension",
+        "type": "enum(operate,diagnose,maintain,interpret,validate,adapt,govern,transmit,remember,reconfigure)",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "context",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "finding",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "evidence_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "assessor_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "observed_at",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "uncertainty",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "DependencyObservation",
+    "studio": "exchange",
+    "collection": "dependency-observations",
+    "initial_state": "draft",
+    "transitions": [
+      {
+        "from": "draft",
+        "to": "recorded"
+      },
+      {
+        "from": "recorded",
+        "to": "reviewed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "subject_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "function",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "dependency_type",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "provider_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "alternatives",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "switching_cost",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "evidence_refs",
+        "type": "refs",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "observed_at",
+        "type": "date",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "Workspace",
+    "studio": "core",
+    "collection": "workspace",
+    "initial_state": "active",
+    "transitions": [
+      {
+        "from": "active",
+        "to": "closed"
+      },
+      {
+        "from": "active",
+        "to": "suspended"
+      },
+      {
+        "from": "suspended",
+        "to": "active"
+      },
+      {
+        "from": "suspended",
+        "to": "closed"
+      }
+    ],
+    "fields": [
+      {
+        "name": "project_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "context_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "enabled_studios",
+        "type": "texts",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "preferences",
+        "type": "object",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  },
+  {
+    "entity": "CaptureIntent",
+    "studio": "core",
+    "collection": "captures",
+    "initial_state": "staged",
+    "transitions": [
+      {
+        "from": "staged",
+        "to": "submitted"
+      },
+      {
+        "from": "submitted",
+        "to": "committed"
+      },
+      {
+        "from": "submitted",
+        "to": "rejected"
+      },
+      {
+        "from": "submitted",
+        "to": "uncertain"
+      },
+      {
+        "from": "uncertain",
+        "to": "committed"
+      },
+      {
+        "from": "uncertain",
+        "to": "rejected"
+      }
+    ],
+    "fields": [
+      {
+        "name": "subject_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "staged_output_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "rights_ref",
+        "type": "ref",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "digest",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      },
+      {
+        "name": "idempotency_key",
+        "type": "text",
+        "optional": false,
+        "server_managed": false
+      }
+    ]
+  }
+]

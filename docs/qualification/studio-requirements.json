@@ -1,0 +1,353 @@
+[
+  {
+    "id": "KAT2-01-01",
+    "studio": "research",
+    "requirement": "The original pinned protocol remains; the new analysis is labelled post hoc and no preregistration is backdated.",
+    "source": "target design",
+    "cases": [
+      "QC-01-01"
+    ]
+  },
+  {
+    "id": "KAT2-01-02",
+    "studio": "research",
+    "requirement": "Start is rejected with POLICY_DENIED or APPROVAL_REQUIRED; no run is created.",
+    "source": "target design",
+    "cases": [
+      "QC-01-02"
+    ]
+  },
+  {
+    "id": "KAT2-01-03",
+    "studio": "research",
+    "requirement": "It remains discoverable to authorized users and review records do not convert it to a positive finding.",
+    "source": "target design",
+    "cases": [
+      "QC-01-03"
+    ]
+  },
+  {
+    "id": "KAT2-02-01",
+    "studio": "engineering",
+    "requirement": "Old finding remains valid only for its pinned baseline; current verification is marked stale.",
+    "source": "target design",
+    "cases": [
+      "QC-02-01"
+    ]
+  },
+  {
+    "id": "KAT2-02-02",
+    "studio": "engineering",
+    "requirement": "No engineering baseline is approved without explicit resolution; loss report is visible.",
+    "source": "target design",
+    "cases": [
+      "QC-02-02"
+    ]
+  },
+  {
+    "id": "KAT2-02-03",
+    "studio": "engineering",
+    "requirement": "No automatic requirement pass; partial output is labelled diagnostic.",
+    "source": "target design",
+    "cases": [
+      "QC-02-03"
+    ]
+  },
+  {
+    "id": "KAT2-03-01",
+    "studio": "laboratory",
+    "requirement": "Run cannot become ready; exact failing prerequisite is displayed.",
+    "source": "target design",
+    "cases": [
+      "QC-03-01"
+    ]
+  },
+  {
+    "id": "KAT2-03-02",
+    "studio": "laboratory",
+    "requirement": "Original and correction remain linked, and downstream analyses pin the chosen revision.",
+    "source": "target design",
+    "cases": [
+      "QC-03-02"
+    ]
+  },
+  {
+    "id": "KAT2-03-03",
+    "studio": "laboratory",
+    "requirement": "Uncertain status is explicit; reconcile before retry and do not fabricate measurements.",
+    "source": "target design",
+    "cases": [
+      "QC-03-03"
+    ]
+  },
+  {
+    "id": "KAT2-04-01",
+    "studio": "fabrication",
+    "requirement": "As-built release is blocked until approved or explicitly rejected.",
+    "source": "target design",
+    "cases": [
+      "QC-04-01"
+    ]
+  },
+  {
+    "id": "KAT2-04-02",
+    "studio": "fabrication",
+    "requirement": "Exactly one reservation or explicit reconciliation; no second stock decrement.",
+    "source": "target design",
+    "cases": [
+      "QC-04-02"
+    ]
+  },
+  {
+    "id": "KAT2-04-03",
+    "studio": "fabrication",
+    "requirement": "Build disposition is not accepted; rework or rejection is visible.",
+    "source": "target design",
+    "cases": [
+      "QC-04-03"
+    ]
+  },
+  {
+    "id": "KAT2-05-01",
+    "studio": "data",
+    "requirement": "Strong claim rejected; explicit weaker profile or pinned input required.",
+    "source": "target design",
+    "cases": [
+      "QC-05-01"
+    ]
+  },
+  {
+    "id": "KAT2-05-02",
+    "studio": "data",
+    "requirement": "Denied, no content exposed, minimized audit event.",
+    "source": "target design",
+    "cases": [
+      "QC-05-02"
+    ]
+  },
+  {
+    "id": "KAT2-05-03",
+    "studio": "data",
+    "requirement": "Compute succeeds but capture remains pending; no published manifest or ready claim.",
+    "source": "target design",
+    "cases": [
+      "QC-05-03"
+    ]
+  },
+  {
+    "id": "KAT2-06-01",
+    "studio": "validation",
+    "requirement": "Approval denied; conflict and reason retained.",
+    "source": "target design",
+    "cases": [
+      "QC-06-01"
+    ]
+  },
+  {
+    "id": "KAT2-06-02",
+    "studio": "validation",
+    "requirement": "Result remains inconclusive or failed according to criteria, never auto-confirmed.",
+    "source": "target design",
+    "cases": [
+      "QC-06-02"
+    ]
+  },
+  {
+    "id": "KAT2-06-03",
+    "studio": "validation",
+    "requirement": "Publication state changes through owner receipt; original permitted evidence remains linked.",
+    "source": "target design",
+    "cases": [
+      "QC-06-03"
+    ]
+  },
+  {
+    "id": "KAT2-07-01",
+    "studio": "explorer",
+    "requirement": "Two sources remain visible; the third is marked unavailable and coverage is partial.",
+    "source": "target design",
+    "cases": [
+      "QC-07-01"
+    ]
+  },
+  {
+    "id": "KAT2-07-02",
+    "studio": "explorer",
+    "requirement": "No result, count, snippet or facet reveals it.",
+    "source": "target design",
+    "cases": [
+      "QC-07-02"
+    ]
+  },
+  {
+    "id": "KAT2-07-03",
+    "studio": "explorer",
+    "requirement": "No merge or exactMatch; reviewer sees distinct namespaces and evidence.",
+    "source": "target design",
+    "cases": [
+      "QC-07-03"
+    ]
+  },
+  {
+    "id": "KAT2-08-01",
+    "studio": "exchange",
+    "requirement": "Owner confirms at most one reservation; other receives conflict or alternate offer.",
+    "source": "target design",
+    "cases": [
+      "QC-08-01"
+    ]
+  },
+  {
+    "id": "KAT2-08-02",
+    "studio": "exchange",
+    "requirement": "Current authorization fails, reservation alone cannot grant access.",
+    "source": "target design",
+    "cases": [
+      "QC-08-02"
+    ]
+  },
+  {
+    "id": "KAT2-08-03",
+    "studio": "exchange",
+    "requirement": "Missingness shown, not zero; no aggregate rank or automatic causal claim.",
+    "source": "target design",
+    "cases": [
+      "QC-08-03"
+    ]
+  },
+  {
+    "id": "KAT2-C-01",
+    "studio": "cross-cutting",
+    "requirement": "All workspace, event, search, capture, and owner references remain scope-bound; unauthorized records and counts undisclosed.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-01"
+    ]
+  },
+  {
+    "id": "KAT2-C-02",
+    "studio": "cross-cutting",
+    "requirement": "409 IDEMPOTENCY_CONFLICT; original record unchanged.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-02"
+    ]
+  },
+  {
+    "id": "KAT2-C-03",
+    "studio": "cross-cutting",
+    "requirement": "One commit, one 409; diff/reload available; no lost update.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-03"
+    ]
+  },
+  {
+    "id": "KAT2-C-04",
+    "studio": "cross-cutting",
+    "requirement": "New privileged effect denied; session/cache invalidated per adopted contract; no cross-owner rights inferred.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-04"
+    ]
+  },
+  {
+    "id": "KAT2-C-05",
+    "studio": "cross-cutting",
+    "requirement": "Reject transition; no durable artifact advertised.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-05"
+    ]
+  },
+  {
+    "id": "KAT2-C-06",
+    "studio": "cross-cutting",
+    "requirement": "Each context is independently verified; no automatic authority merge.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-06"
+    ]
+  },
+  {
+    "id": "KAT2-C-07",
+    "studio": "cross-cutting",
+    "requirement": "Konnaxion/Katalyse cannot independently edit task status; link to owner.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-07"
+    ]
+  },
+  {
+    "id": "KAT2-C-08",
+    "studio": "cross-cutting",
+    "requirement": "Logical identity unchanged when verified, new representation distinguished.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-08"
+    ]
+  },
+  {
+    "id": "KAT2-C-09",
+    "studio": "cross-cutting",
+    "requirement": "Reject semantic authoring; explicit reviewable crosswalk only.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-09"
+    ]
+  },
+  {
+    "id": "KAT2-C-10",
+    "studio": "cross-cutting",
+    "requirement": "No published/committed status until verified owner receipt.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-10"
+    ]
+  },
+  {
+    "id": "KAT2-C-11",
+    "studio": "cross-cutting",
+    "requirement": "Fail closed; no permissive fallback.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-11"
+    ]
+  },
+  {
+    "id": "KAT2-C-12",
+    "studio": "cross-cutting",
+    "requirement": "Integrity verified; coverage partial; no claimed complete reproducibility.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-12"
+    ]
+  },
+  {
+    "id": "KAT2-C-13",
+    "studio": "cross-cutting",
+    "requirement": "Descriptor contains only safe presentation fields; privileged endpoint not exposed.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-13"
+    ]
+  },
+  {
+    "id": "KAT2-C-14",
+    "studio": "cross-cutting",
+    "requirement": "Current policy verified; stale grants not restored; outbox replay deduplicated.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-14"
+    ]
+  },
+  {
+    "id": "KAT2-C-15",
+    "studio": "cross-cutting",
+    "requirement": "Evidence retained; report contradicting hypothesis; no forced positive score.",
+    "source": "target design and source-backed boundary",
+    "cases": [
+      "QC-C-15"
+    ]
+  }
+]

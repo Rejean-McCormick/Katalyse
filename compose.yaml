@@ -1,0 +1,41 @@
+services:
+  database:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: katalyse
+      POSTGRES_USER: katalyse
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a local development password}
+    volumes: [database:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U katalyse -d katalyse']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  katalyse:
+    build: .
+    environment:
+      KATALYSE_MODE: demo
+      KATALYSE_ALLOW_PUBLIC_SEARCH: ${KATALYSE_ALLOW_PUBLIC_SEARCH:-0}
+      KATALYSE_DEMO_TOKEN: ${KATALYSE_DEMO_TOKEN:?Set demo bearer token}
+      KATALYSE_REVIEWER_TOKEN: ${KATALYSE_REVIEWER_TOKEN:-}
+      KATALYSE_OTHER_TOKEN: ${KATALYSE_OTHER_TOKEN:-}
+      KATALYSE_CURSOR_SECRET: ${KATALYSE_CURSOR_SECRET:?Set a cursor secret}
+      KATALYSE_DATABASE_URL: ${KATALYSE_DATABASE_URL:?Set PostgreSQL SQLAlchemy URL}
+    ports: ['127.0.0.1:8000:8000']
+    depends_on:
+      database:
+        condition: service_healthy
+  worker:
+    build: .
+    command: ["python", "-m", "katalyse.worker"]
+    environment:
+      KATALYSE_MODE: demo
+      KATALYSE_DATABASE_URL: ${KATALYSE_DATABASE_URL:?Set PostgreSQL SQLAlchemy URL}
+      KATALYSE_ALLOW_PUBLIC_SEARCH: ${KATALYSE_ALLOW_PUBLIC_SEARCH:-0}
+      KATALYSE_SEARCH_CONTACT: ${KATALYSE_SEARCH_CONTACT:-}
+    depends_on:
+      database:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  database:

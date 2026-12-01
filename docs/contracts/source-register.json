@@ -1,0 +1,112 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "attachment": "Konstruct (Project Collaboration Spaces) - first sub-module under keenKonnect.md",
+      "member": null,
+      "sha256": "7d6797a4990341fb3a192eaa0028ffaa1ee914be2fbd3ca5e7756237125d439b"
+    },
+    {
+      "id": "S02",
+      "attachment": "Stockage (Secure Repository & Versioned Storage) - second sub-module under keenKonnect.md",
+      "member": null,
+      "sha256": "e99819e876a36e7f6c00147cd9e44cad8efb199ab06d899a224f10b1b7366cc8"
+    },
+    {
+      "id": "S03",
+      "attachment": "keenKonnect-kompendio-v1.md(1).md",
+      "member": null,
+      "sha256": "963cbdf59802313cc32f201c5eb90a3d302c75bc1a585073d1316cde076bc061"
+    },
+    {
+      "id": "S04",
+      "attachment": "keenKonnect-kintsugi-upgrade-v1.md(1).md",
+      "member": null,
+      "sha256": "0ccae8e9722335334564426d845d785ec1c987eaa0e76ae35ecaacb071d20015"
+    },
+    {
+      "id": "S05",
+      "attachment": "Keen-Konnect-docs.zip",
+      "member": "docs/10_INTEGRATIONS.md",
+      "sha256": "4788f0199ee568b7577b0aa3cbefdd4701dea332d6c2bd3914ea9461bb387323"
+    },
+    {
+      "id": "S06",
+      "attachment": "znapshot_Kristal-Framework_11301557.zip",
+      "member": "docs/03_CORE_INVARIANTS.md",
+      "sha256": "d932df4d654a20cf18dcb85bfcafc875a057721ea4e5d9aefbad17213e275444"
+    },
+    {
+      "id": "S07",
+      "attachment": "znapshot_konfid_11301631.zip",
+      "member": "docs/BRANCH08_POLICY_BRIDGE.md",
+      "sha256": "c1d599a6fa5874a5b205e61b88618c422abe859e5ce9d4e8439c35647d636825"
+    },
+    {
+      "id": "S08",
+      "attachment": "interaction_kernel_Code_snapshot(5).zip",
+      "member": "docs/adrs/ADR-IK-05-operational-state-artifact-boundary.md",
+      "sha256": "1eb8e45f78389b93a8a9208e4ba642f4ef24e6aa118f1907a1572f616c4956f0"
+    },
+    {
+      "id": "S09",
+      "attachment": "interaction_kernel_Code_snapshot(5).zip",
+      "member": "docs/adrs/ADR-IK-07-daat-kristal-v7-boundary.md",
+      "sha256": "1b08ef839cb14b8d3a79283ade52dffd83a65a28e9c0721e4116af7bfbfbc9ca"
+    },
+    {
+      "id": "S10",
+      "attachment": "kOA_Digital_Ecosystem_Code_snapshot(8).zip",
+      "member": "docs/2-Technical-Reference/10-system/authority-map.md",
+      "sha256": "63999be129f3a13e1f393470acadc7cc28182878836b0dc643cc83f4b06590e1"
+    },
+    {
+      "id": "S11",
+      "attachment": "kOA_Digital_Ecosystem_Code_snapshot(8).zip",
+      "member": "docs/2-Technical-Reference/40-integration/identity-oidc/standalone-resilience.md",
+      "sha256": "068ec7c5e100d02e0b99d9461a3f599b05c7eaa3f916823e938cfd79131d169f"
+    },
+    {
+      "id": "S12",
+      "attachment": "kOA_Digital_Ecosystem_Code_snapshot(8).zip",
+      "member": "docs/MULTILINGUE_ARCHITECTURE.md",
+      "sha256": "33981248f01732d74e0370f8371f77609ff425a2505b45a4a0e81457a2e02e18"
+    },
+    {
+      "id": "S13",
+      "attachment": "Konnaxion_Worlds_Code_snapshot(7).zip",
+      "member": "docs/Technical-Reference/Worlds/04_DATA_OWNERSHIP_MATRIX.md",
+      "sha256": "565b72d39fbbf2e08dd592299712c55843fd7df86a9a39a60ce25604aa91fac2"
+    },
+    {
+      "id": "S14",
+      "attachment": "Konnaxion_Capsule_Manager_Code_snapshot(4).zip",
+      "member": "docs/DOC-23_Capsule_Installed_Artifact_and_Composition_Contract.md",
+      "sha256": "7151839bcedd8407562ce67c5cb36e39a78e8aa2911c3195f38e0aadbb6236d0"
+    },
+    {
+      "id": "S15",
+      "attachment": "KonnaxionDiag_Code_snapshot(4).zip",
+      "member": "docs/BRANCH08_STRICT_RELEASE_VERIFICATION.md",
+      "sha256": "a7b6b38d8f5758268b5dd3d30fbe26f7f1852750f9a056b97e4c7872b8b0c822"
+    },
+    {
+      "id": "S16",
+      "attachment": "kOADiag_Code_snapshot(2).zip",
+      "member": "docs/en/INTEGRATIONS.md",
+      "sha256": "848870aa3bc5e79ab1f1844124a8b800af312aa6c5f25cc558dcdba6e7b05c3f"
+    },
+    {
+      "id": "S17",
+      "attachment": "Science_Silk_Road.zip",
+      "member": "Science_Silk_Road/science_silk_road/docs/04-capability-trajectories.md",
+      "sha256": "eba796c8a7568a53d1bc403e4d9921312c758baf76d89325f682fcfa8e9f0499"
+    },
+    {
+      "id": "S18",
+      "attachment": "Konnaxion_Code_snapshot(8).zip",
+      "member": "backend/konnaxion/keenkonnect/school_access.py",
+      "sha256": "dfaf8d369ce10d83b4bc403f68a5ebd62bf13f99e07120fca2b97e73071933e3"
+    }
+  ]
+}

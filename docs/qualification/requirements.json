@@ -1,0 +1,283 @@
+{
+  "schema": "katalyse.requirements/1.0",
+  "status": "target",
+  "requirements": [
+    {
+      "id": "R01",
+      "requirement": "Single project authority and verified context",
+      "invariants": [
+        "I02",
+        "I03"
+      ],
+      "document": "03_ARCHITECTURE.md",
+      "cases": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "R02",
+      "requirement": "Eight Studios share one workbench",
+      "invariants": [
+        "I01",
+        "I02"
+      ],
+      "document": "05_WORKSPACE_UX.md",
+      "cases": [
+        "Q03"
+      ]
+    },
+    {
+      "id": "R03",
+      "requirement": "Protocol and evidence revision integrity",
+      "invariants": [
+        "I06",
+        "I09"
+      ],
+      "document": "studios/research.md",
+      "cases": [
+        "Q04"
+      ]
+    },
+    {
+      "id": "R04",
+      "requirement": "Engineering requirement verification traceability",
+      "invariants": [
+        "I07"
+      ],
+      "document": "studios/engineering.md",
+      "cases": [
+        "Q05"
+      ]
+    },
+    {
+      "id": "R05",
+      "requirement": "Laboratory observations and deviations",
+      "invariants": [
+        "I06",
+        "I09"
+      ],
+      "document": "studios/laboratory.md",
+      "cases": [
+        "Q06"
+      ]
+    },
+    {
+      "id": "R06",
+      "requirement": "As-built configuration and inspection",
+      "invariants": [
+        "I07"
+      ],
+      "document": "studios/fabrication.md",
+      "cases": [
+        "Q07"
+      ]
+    },
+    {
+      "id": "R07",
+      "requirement": "Bounded reproducible computation",
+      "invariants": [
+        "I07",
+        "I14"
+      ],
+      "document": "studios/data.md",
+      "cases": [
+        "Q08",
+        "Q09"
+      ]
+    },
+    {
+      "id": "R08",
+      "requirement": "Independent review and replication",
+      "invariants": [
+        "I07",
+        "I08"
+      ],
+      "document": "studios/validation.md",
+      "cases": [
+        "Q10",
+        "Q11"
+      ]
+    },
+    {
+      "id": "R09",
+      "requirement": "Authorized source discovery and capture",
+      "invariants": [
+        "I11",
+        "I16"
+      ],
+      "document": "08_CORPORA.md",
+      "cases": [
+        "Q12",
+        "Q13"
+      ]
+    },
+    {
+      "id": "R10",
+      "requirement": "Exclusive resource and revocation",
+      "invariants": [
+        "I16",
+        "I19"
+      ],
+      "document": "10_RESOURCE_EXCHANGE.md",
+      "cases": [
+        "Q14",
+        "Q15"
+      ]
+    },
+    {
+      "id": "R11",
+      "requirement": "Logical artifact vs byte identity",
+      "invariants": [
+        "I05",
+        "I06",
+        "I10"
+      ],
+      "document": "09_ARTIFACTS.md",
+      "cases": [
+        "Q16",
+        "Q17"
+      ]
+    },
+    {
+      "id": "R12",
+      "requirement": "Assembly qualification and portability",
+      "invariants": [
+        "I04"
+      ],
+      "document": "07_KINTSUGI.md",
+      "cases": [
+        "Q18",
+        "Q19"
+      ]
+    },
+    {
+      "id": "R13",
+      "requirement": "Capability and dependency vectors",
+      "invariants": [
+        "I17"
+      ],
+      "document": "11_CAPABILITY_OBSERVATORY.md",
+      "cases": [
+        "Q20"
+      ]
+    },
+    {
+      "id": "R14",
+      "requirement": "Security and policy fail closed",
+      "invariants": [
+        "I03",
+        "I19"
+      ],
+      "document": "12_SECURITY.md",
+      "cases": [
+        "Q02",
+        "Q21",
+        "Q22"
+      ]
+    },
+    {
+      "id": "R15",
+      "requirement": "Local commit and reconciliation",
+      "invariants": [
+        "I13",
+        "I14"
+      ],
+      "document": "15_PERSISTENCE_EXECUTION.md",
+      "cases": [
+        "Q09",
+        "Q23"
+      ]
+    },
+    {
+      "id": "R16",
+      "requirement": "Pinned owner contracts and loss",
+      "invariants": [
+        "I10",
+        "I14"
+      ],
+      "document": "13_INTEGRATIONS.md",
+      "cases": [
+        "Q17",
+        "Q24"
+      ]
+    },
+    {
+      "id": "R17",
+      "requirement": "Multilingual identity preservation",
+      "invariants": [
+        "I15"
+      ],
+      "document": "16_MULTILINGUAL.md",
+      "cases": [
+        "Q25"
+      ]
+    },
+    {
+      "id": "R18",
+      "requirement": "Release, activation and restore separation",
+      "invariants": [
+        "I18",
+        "I20"
+      ],
+      "document": "17_OPERATIONS.md",
+      "cases": [
+        "Q26",
+        "Q27"
+      ]
+    },
+    {
+      "id": "R19",
+      "requirement": "Access-filtered search and cache",
+      "invariants": [
+        "I11",
+        "I12"
+      ],
+      "document": "15_PERSISTENCE_EXECUTION.md",
+      "cases": [
+        "Q12",
+        "Q21"
+      ]
+    },
+    {
+      "id": "R20",
+      "requirement": "Complete interinstitutional journey",
+      "invariants": [
+        "I01",
+        "I17",
+        "I18"
+      ],
+      "document": "01_PRODUCT.md",
+      "cases": [
+        "Q28",
+        "Q29"
+      ]
+    },
+    {
+      "id": "R21",
+      "requirement": "Research ethics and safe operation",
+      "invariants": [
+        "I19"
+      ],
+      "document": "12_SECURITY.md",
+      "cases": [
+        "Q06",
+        "Q15",
+        "Q22"
+      ]
+    },
+    {
+      "id": "R22",
+      "requirement": "Native command validation",
+      "invariants": [
+        "I13",
+        "I14"
+      ],
+      "document": "14_API_EVENTS.md",
+      "cases": [
+        "Q23",
+        "Q30"
+      ]
+    }
+  ]
+}

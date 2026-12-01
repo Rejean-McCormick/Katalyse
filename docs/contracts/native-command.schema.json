@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Katalyse native command envelope \u2014 target",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "command_id",
+    "action",
+    "target",
+    "workspace_id",
+    "payload"
+  ],
+  "properties": {
+    "command_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "action": {
+      "enum": [
+        "protocol.submit_review",
+        "protocol.approve",
+        "experiment.start",
+        "experiment.abort",
+        "observation.correct",
+        "design.seal",
+        "run.cancel",
+        "capture.submit",
+        "review.submit",
+        "manifest.seal",
+        "manifest.request_publication",
+        "access.request_reservation",
+        "access.cancel",
+        "assembly.suspend"
+      ]
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "id",
+        "expected_revision"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "workspace_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "payload": {
+      "type": "object",
+      "description": "Validate against action-specific closed schema before effect; this envelope alone is insufficient."
+    }
+  }
+}

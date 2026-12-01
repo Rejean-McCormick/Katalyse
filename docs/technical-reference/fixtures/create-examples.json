@@ -1,0 +1,1706 @@
+[
+  {
+    "entity": "Study",
+    "valid_create": {
+      "question": "Example fixture value",
+      "objective": "Example fixture value",
+      "study_type": "exploratory",
+      "method_rationale": "Example fixture value",
+      "ethics_required": false
+    },
+    "invalid_create_extra_scope": {
+      "question": "Example fixture value",
+      "objective": "Example fixture value",
+      "study_type": "exploratory",
+      "method_rationale": "Example fixture value",
+      "ethics_required": false,
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Hypothesis",
+    "valid_create": {
+      "study_id": "550e8400-e29b-41d4-a716-446655440000",
+      "statement": "Example fixture value",
+      "falsification_criteria": "Example fixture value",
+      "prior_evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "study_id": "550e8400-e29b-41d4-a716-446655440000",
+      "statement": "Example fixture value",
+      "falsification_criteria": "Example fixture value",
+      "prior_evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Protocol",
+    "valid_create": {
+      "study_id": "550e8400-e29b-41d4-a716-446655440000",
+      "steps": [
+        "Example fixture value"
+      ],
+      "controls": "Example fixture value",
+      "acceptance_criteria": "Example fixture value",
+      "resource_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "safety_constraints": "Example fixture value",
+      "analysis_rules": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "study_id": "550e8400-e29b-41d4-a716-446655440000",
+      "steps": [
+        "Example fixture value"
+      ],
+      "controls": "Example fixture value",
+      "acceptance_criteria": "Example fixture value",
+      "resource_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "safety_constraints": "Example fixture value",
+      "analysis_rules": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Claim",
+    "valid_create": {
+      "statement": "Example fixture value",
+      "scope_description": "Example fixture value",
+      "evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "method_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "counterevidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "uncertainty": "Example fixture value",
+      "limitations": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "statement": "Example fixture value",
+      "scope_description": "Example fixture value",
+      "evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "method_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "counterevidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "uncertainty": "Example fixture value",
+      "limitations": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "EngineeringDesign",
+    "valid_create": {
+      "purpose": "Example fixture value",
+      "design_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "requirement_baseline": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "configuration": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "interface_constraints": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "purpose": "Example fixture value",
+      "design_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "requirement_baseline": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "configuration": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "interface_constraints": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Requirement",
+    "valid_create": {
+      "design_id": "550e8400-e29b-41d4-a716-446655440000",
+      "statement": "Example fixture value",
+      "rationale": "Example fixture value",
+      "acceptance_criterion": "Example fixture value",
+      "priority": "must",
+      "verification_method": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "design_id": "550e8400-e29b-41d4-a716-446655440000",
+      "statement": "Example fixture value",
+      "rationale": "Example fixture value",
+      "acceptance_criterion": "Example fixture value",
+      "priority": "must",
+      "verification_method": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "VerificationCase",
+    "valid_create": {
+      "design_id": "550e8400-e29b-41d4-a716-446655440000",
+      "requirement_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "method": "Example fixture value",
+      "conditions": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "design_id": "550e8400-e29b-41d4-a716-446655440000",
+      "requirement_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "method": "Example fixture value",
+      "conditions": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "DesignChange",
+    "valid_create": {
+      "design_id": "550e8400-e29b-41d4-a716-446655440000",
+      "from_revision": 1,
+      "proposed_change": "Example fixture value",
+      "impact_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "reason": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "design_id": "550e8400-e29b-41d4-a716-446655440000",
+      "from_revision": 1,
+      "proposed_change": "Example fixture value",
+      "impact_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "reason": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Experiment",
+    "valid_create": {
+      "protocol_id": "550e8400-e29b-41d4-a716-446655440000",
+      "protocol_revision": 1,
+      "operator_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "planned_start": "2026-11-30T00:00:00Z",
+      "planned_end": "2026-11-30T00:00:00Z",
+      "resource_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "protocol_id": "550e8400-e29b-41d4-a716-446655440000",
+      "protocol_revision": 1,
+      "operator_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "planned_start": "2026-11-30T00:00:00Z",
+      "planned_end": "2026-11-30T00:00:00Z",
+      "resource_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Observation",
+    "valid_create": {
+      "experiment_id": "550e8400-e29b-41d4-a716-446655440000",
+      "observed_at": "2026-11-30T00:00:00Z",
+      "property": "Example fixture value",
+      "source_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "quantity": 1.25,
+      "unit": "m"
+    },
+    "invalid_create_extra_scope": {
+      "experiment_id": "550e8400-e29b-41d4-a716-446655440000",
+      "observed_at": "2026-11-30T00:00:00Z",
+      "property": "Example fixture value",
+      "source_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "quantity": 1.25,
+      "unit": "m",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "SampleCustody",
+    "valid_create": {
+      "experiment_id": "550e8400-e29b-41d4-a716-446655440000",
+      "sample_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "from_custodian": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "to_custodian": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "occurred_at": "2026-11-30T00:00:00Z",
+      "condition": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "experiment_id": "550e8400-e29b-41d4-a716-446655440000",
+      "sample_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "from_custodian": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "to_custodian": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "occurred_at": "2026-11-30T00:00:00Z",
+      "condition": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Deviation",
+    "valid_create": {
+      "experiment_id": "550e8400-e29b-41d4-a716-446655440000",
+      "protocol_step": "Example fixture value",
+      "occurred_at": "2026-11-30T00:00:00Z",
+      "reason": "Example fixture value",
+      "impact": "Example fixture value",
+      "disposition": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "experiment_id": "550e8400-e29b-41d4-a716-446655440000",
+      "protocol_step": "Example fixture value",
+      "occurred_at": "2026-11-30T00:00:00Z",
+      "reason": "Example fixture value",
+      "impact": "Example fixture value",
+      "disposition": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "FabricationPlan",
+    "valid_create": {
+      "design_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "bom_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "operations": [
+        "Example fixture value"
+      ],
+      "resource_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "checks": [
+        "Example fixture value"
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "design_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "bom_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "operations": [
+        "Example fixture value"
+      ],
+      "resource_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "checks": [
+        "Example fixture value"
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "BuildRun",
+    "valid_create": {
+      "plan_id": "550e8400-e29b-41d4-a716-446655440000",
+      "plan_revision": 1,
+      "operator_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "material_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "plan_id": "550e8400-e29b-41d4-a716-446655440000",
+      "plan_revision": 1,
+      "operator_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "material_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Inspection",
+    "valid_create": {
+      "build_id": "550e8400-e29b-41d4-a716-446655440000",
+      "criterion": "Example fixture value",
+      "actual": "Example fixture value",
+      "result": "pass",
+      "evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "build_id": "550e8400-e29b-41d4-a716-446655440000",
+      "criterion": "Example fixture value",
+      "actual": "Example fixture value",
+      "result": "pass",
+      "evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Substitution",
+    "valid_create": {
+      "build_id": "550e8400-e29b-41d4-a716-446655440000",
+      "original_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "replacement_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "rationale": "Example fixture value",
+      "evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "build_id": "550e8400-e29b-41d4-a716-446655440000",
+      "original_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "replacement_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "rationale": "Example fixture value",
+      "evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "AnalysisPlan",
+    "valid_create": {
+      "question_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "input_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "code_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "environment_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "parameters": {},
+      "metric_definitions": [
+        "Example fixture value"
+      ],
+      "reproducibility": "logical"
+    },
+    "invalid_create_extra_scope": {
+      "question_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "input_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "code_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "environment_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "parameters": {},
+      "metric_definitions": [
+        "Example fixture value"
+      ],
+      "reproducibility": "logical",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "ExecutionRun",
+    "valid_create": {
+      "plan_id": "550e8400-e29b-41d4-a716-446655440000",
+      "plan_revision": 1,
+      "assembly_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "cpu_seconds": 1,
+      "memory_bytes": 1
+    },
+    "invalid_create_extra_scope": {
+      "plan_id": "550e8400-e29b-41d4-a716-446655440000",
+      "plan_revision": 1,
+      "assembly_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "cpu_seconds": 1,
+      "memory_bytes": 1,
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "RunComparison",
+    "valid_create": {
+      "run_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "comparison_method": "Example fixture value",
+      "tolerance": "Example fixture value",
+      "findings": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "run_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "comparison_method": "Example fixture value",
+      "tolerance": "Example fixture value",
+      "findings": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Review",
+    "valid_create": {
+      "subject_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "reviewer_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "conflict_declaration": "Example fixture value",
+      "criteria": [
+        "Example fixture value"
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "subject_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "reviewer_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "conflict_declaration": "Example fixture value",
+      "criteria": [
+        "Example fixture value"
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "ReplicationAttempt",
+    "valid_create": {
+      "original_release_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "method_relation": "exact_replay",
+      "context_description": "Example fixture value",
+      "comparison_plan": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "original_release_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "method_relation": "exact_replay",
+      "context_description": "Example fixture value",
+      "comparison_plan": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "ReproducibilityManifest",
+    "valid_create": {
+      "work_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "input_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "method_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "tool_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "output_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "rights": "Example fixture value",
+      "omissions": [
+        "Example fixture value"
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "work_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "input_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "method_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "tool_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "output_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "rights": "Example fixture value",
+      "omissions": [
+        "Example fixture value"
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Dispute",
+    "valid_create": {
+      "subject_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "reason": "Example fixture value",
+      "counterevidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "subject_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "reason": "Example fixture value",
+      "counterevidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "CorpusBinding",
+    "valid_create": {
+      "source_platform_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "source_revision": "Example fixture value",
+      "license_evidence_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "retrieval_recipe": "Example fixture value",
+      "rights_profile": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      }
+    },
+    "invalid_create_extra_scope": {
+      "source_platform_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "source_revision": "Example fixture value",
+      "license_evidence_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "retrieval_recipe": "Example fixture value",
+      "rights_profile": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "SearchSession",
+    "valid_create": {
+      "query": "Example fixture value",
+      "binding_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "max_results": 1,
+      "purpose": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "query": "Example fixture value",
+      "binding_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "max_results": 1,
+      "purpose": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "ContextBundle",
+    "valid_create": {
+      "search_id": "550e8400-e29b-41d4-a716-446655440000",
+      "selected_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "rights_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "omissions": [
+        "Example fixture value"
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "search_id": "550e8400-e29b-41d4-a716-446655440000",
+      "selected_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "rights_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "omissions": [
+        "Example fixture value"
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "CitationCheck",
+    "valid_create": {
+      "bundle_id": "550e8400-e29b-41d4-a716-446655440000",
+      "claim": "Example fixture value",
+      "source_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "finding": "supported",
+      "reason": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "bundle_id": "550e8400-e29b-41d4-a716-446655440000",
+      "claim": "Example fixture value",
+      "source_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "finding": "supported",
+      "reason": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "ResourceOffer",
+    "valid_create": {
+      "custodian_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "resource_type": "Example fixture value",
+      "capability": "Example fixture value",
+      "location": "Example fixture value",
+      "access_conditions": "Example fixture value",
+      "owner_schedule_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      }
+    },
+    "invalid_create_extra_scope": {
+      "custodian_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "resource_type": "Example fixture value",
+      "capability": "Example fixture value",
+      "location": "Example fixture value",
+      "access_conditions": "Example fixture value",
+      "owner_schedule_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "AccessRequest",
+    "valid_create": {
+      "offer_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "purpose": "Example fixture value",
+      "requested_start": "2026-11-30T00:00:00Z",
+      "requested_end": "2026-11-30T00:00:00Z",
+      "constraints": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "offer_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "purpose": "Example fixture value",
+      "requested_start": "2026-11-30T00:00:00Z",
+      "requested_end": "2026-11-30T00:00:00Z",
+      "constraints": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "CooperationAgreementRef",
+    "valid_create": {
+      "party_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "signed_agreement_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "terms_version": "Example fixture value",
+      "valid_from": "2026-11-30T00:00:00Z",
+      "valid_until": "2026-11-30T00:00:00Z",
+      "authorized_scopes": [
+        "Example fixture value"
+      ]
+    },
+    "invalid_create_extra_scope": {
+      "party_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "signed_agreement_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "terms_version": "Example fixture value",
+      "valid_from": "2026-11-30T00:00:00Z",
+      "valid_until": "2026-11-30T00:00:00Z",
+      "authorized_scopes": [
+        "Example fixture value"
+      ],
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "CapabilityObservation",
+    "valid_create": {
+      "subject_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "function": "Example fixture value",
+      "dimension": "operate",
+      "context": "Example fixture value",
+      "finding": "Example fixture value",
+      "evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "assessor_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "observed_at": "2026-11-30T00:00:00Z",
+      "uncertainty": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "subject_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "function": "Example fixture value",
+      "dimension": "operate",
+      "context": "Example fixture value",
+      "finding": "Example fixture value",
+      "evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "assessor_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "observed_at": "2026-11-30T00:00:00Z",
+      "uncertainty": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "DependencyObservation",
+    "valid_create": {
+      "subject_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "function": "Example fixture value",
+      "dependency_type": "Example fixture value",
+      "provider_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "alternatives": "Example fixture value",
+      "switching_cost": "Example fixture value",
+      "evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "observed_at": "2026-11-30T00:00:00Z"
+    },
+    "invalid_create_extra_scope": {
+      "subject_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "function": "Example fixture value",
+      "dependency_type": "Example fixture value",
+      "provider_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "alternatives": "Example fixture value",
+      "switching_cost": "Example fixture value",
+      "evidence_refs": [
+        {
+          "owner": "example-owner",
+          "kind": "fixture",
+          "id": "fixture-1",
+          "scope": "example-scope",
+          "binding": "pinned",
+          "revision": "1"
+        }
+      ],
+      "observed_at": "2026-11-30T00:00:00Z",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "Workspace",
+    "valid_create": {
+      "project_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "context_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "enabled_studios": [
+        "Example fixture value"
+      ],
+      "preferences": {}
+    },
+    "invalid_create_extra_scope": {
+      "project_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "context_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "enabled_studios": [
+        "Example fixture value"
+      ],
+      "preferences": {},
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  },
+  {
+    "entity": "CaptureIntent",
+    "valid_create": {
+      "subject_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "staged_output_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "rights_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "digest": "Example fixture value",
+      "idempotency_key": "Example fixture value"
+    },
+    "invalid_create_extra_scope": {
+      "subject_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "staged_output_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "rights_ref": {
+        "owner": "example-owner",
+        "kind": "fixture",
+        "id": "fixture-1",
+        "scope": "example-scope",
+        "binding": "pinned",
+        "revision": "1"
+      },
+      "digest": "Example fixture value",
+      "idempotency_key": "Example fixture value",
+      "scope": "forged-client-scope"
+    },
+    "note": "Schema-only fixture. Business, rights, parent references and owner evidence are not validated by this example."
+  }
+]

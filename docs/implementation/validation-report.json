@@ -1,0 +1,27 @@
+{
+  "scope": "local development, not production qualification",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "networkx": "3.6.1",
+      "fastapi": "0.128.2",
+      "sqlalchemy": "2.0.50"
+    },
+    "katalyse": "0.2.0"
+  },
+  "pytest": ".......................................                                  [100%]\n39 passed in 8.87s",
+  "local_tool_count": 26,
+  "public_metadata_tool_count": 1,
+  "native_operations": 172,
+  "merged_operations": 190,
+  "pinned_ik_profiles": 14,
+  "javascript_syntax": "passed for default client",
+  "react_build": "blocked by npm registry DNS",
+  "live_metadata": "not tested",
+  "postgresql": "not tested",
+  "docker": "not tested",
+  "koali_owner_adoption": "not tested"
+}

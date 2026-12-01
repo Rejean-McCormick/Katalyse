@@ -1,0 +1,16 @@
+{
+  "status":"candidate-only",
+  "admission_rule":"No live retrieval or mirroring authorized by this inventory; source rights and DaaT/Kompendio contracts must be verified.",
+  "families": {
+    "literature":["OpenAlex","arXiv","Europe PMC","DOAJ","CORE"],
+    "identifiers":["Crossref","DataCite"],
+    "research_data":["Zenodo","OpenAIRE"],
+    "chemistry":["PubChem","ChEBI"],
+    "biology":["UniProt","Ensembl"],
+    "materials":["Materials Project","NOMAD"],
+    "geospatial":["OpenStreetMap"],
+    "energy":["Open Energy Platform"],
+    "mathematics":["OEIS","DLMF"],
+    "electronics":["KiCad libraries"]
+  }
+}

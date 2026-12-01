@@ -1,0 +1,436 @@
+[
+  {
+    "repo": "Akor",
+    "archive_member": "smartdump/Akor_Code_snapshot.zip",
+    "size": 190581,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Arketype",
+    "archive_member": "smartdump/Arketype_Code_snapshot.zip",
+    "size": 1826951,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "D_EncyKlopedia_METADONNEES",
+    "archive_member": "smartdump/D_EncyKlopedia_METADONNEES_Code_snapshot.zip",
+    "size": 2236151,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "D_diK_METADONNEES",
+    "archive_member": "smartdump/D_diK_METADONNEES_Code_snapshot.zip",
+    "size": 1537,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Daat",
+    "archive_member": "smartdump/Daat_Code_snapshot.zip",
+    "size": 783488,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "Ekole-Atelier-Images",
+    "archive_member": "smartdump/Ekole-Atelier-Images_Code_snapshot.zip",
+    "size": 7551313,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Ekole-Pastorale",
+    "archive_member": "smartdump/Ekole-Pastorale_Code_snapshot.zip",
+    "size": 3857693,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Ekole-Quebec",
+    "archive_member": "smartdump/Ekole-Quebec_Code_snapshot.zip",
+    "size": 20791152,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Ekole",
+    "archive_member": "smartdump/Ekole_Code_snapshot.zip",
+    "size": 12465981,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "EncyKlopedia",
+    "archive_member": "smartdump/EncyKlopedia_Code_snapshot.zip",
+    "size": 20849869,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "HomePage-initkoa.org",
+    "archive_member": "smartdump/HomePage-initkoa.org_Code_snapshot.zip",
+    "size": 13068519,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Interaction-Kernel",
+    "archive_member": "smartdump/Interaction-Kernel_Code_snapshot.zip",
+    "size": 216622,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "Karacter",
+    "archive_member": "smartdump/Karacter_Code_snapshot.zip",
+    "size": 755531,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Kin-City",
+    "archive_member": "smartdump/Kin-City_Code_snapshot.zip",
+    "size": 12841961,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Koali-Control-Panel",
+    "archive_member": "smartdump/Koali-Control-Panel_Code_snapshot.zip",
+    "size": 275446,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Koali-Scenario-Mosaic",
+    "archive_member": "smartdump/Koali-Scenario-Mosaic_Code_snapshot.zip",
+    "size": 874059,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Koali-Spaces",
+    "archive_member": "smartdump/Koali-Spaces_Code_snapshot.zip",
+    "size": 501005,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "Kolor",
+    "archive_member": "smartdump/Kolor_Code_snapshot.zip",
+    "size": 226325,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Kompiler",
+    "archive_member": "smartdump/Kompiler_Code_snapshot.zip",
+    "size": 411971,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Kompose",
+    "archive_member": "smartdump/Kompose_Code_snapshot.zip",
+    "size": 279065,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Konductor",
+    "archive_member": "smartdump/Konductor_Code_snapshot.zip",
+    "size": 140571,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Konfid",
+    "archive_member": "smartdump/Konfid_Code_snapshot.zip",
+    "size": 207630,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "Konnaxion-Capsule-Manager",
+    "archive_member": "smartdump/Konnaxion-Capsule-Manager_Code_snapshot.zip",
+    "size": 1795527,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "Konnaxion-Worlds",
+    "archive_member": "smartdump/Konnaxion-Worlds_Code_snapshot.zip",
+    "size": 1681479,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "KonnaxionDiag",
+    "archive_member": "smartdump/KonnaxionDiag_Code_snapshot.zip",
+    "size": 308376,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "Konnaxion",
+    "archive_member": "smartdump/Konnaxion_Code_snapshot.zip",
+    "size": 3858486,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "Konstellation-Light",
+    "archive_member": "smartdump/Konstellation-Light_Code_snapshot.zip",
+    "size": 13571397,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Konstellation-Publisher",
+    "archive_member": "smartdump/Konstellation-Publisher_Code_snapshot.zip",
+    "size": 73910,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Konstellation",
+    "archive_member": "smartdump/Konstellation_Code_snapshot.zip",
+    "size": 3592964,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Kontainer",
+    "archive_member": "smartdump/Kontainer_Code_snapshot.zip",
+    "size": 127879,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Kontexte",
+    "archive_member": "smartdump/Kontexte_Code_snapshot.zip",
+    "size": 671987,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Kristal-Authoring-Kit",
+    "archive_member": "smartdump/Kristal-Authoring-Kit_Code_snapshot.zip",
+    "size": 704058,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Kristal-Framework",
+    "archive_member": "smartdump/Kristal-Framework_Code_snapshot.zip",
+    "size": 1551896,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "Kristal-Integration-Pack",
+    "archive_member": "smartdump/Kristal-Integration-Pack_Code_snapshot.zip",
+    "size": 167317,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Kristal-Manager",
+    "archive_member": "smartdump/Kristal-Manager_Code_snapshot.zip",
+    "size": 5141389,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "KristalDiag",
+    "archive_member": "smartdump/KristalDiag_Code_snapshot.zip",
+    "size": 534827,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Kristalizer",
+    "archive_member": "smartdump/Kristalizer_Code_snapshot.zip",
+    "size": 153409,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "LevelUpDiag-Orgo",
+    "archive_member": "smartdump/LevelUpDiag-Orgo_Code_snapshot.zip",
+    "size": 249184,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "LevelUpDiag-kOA-Linux",
+    "archive_member": "smartdump/LevelUpDiag-kOA-Linux_Code_snapshot.zip",
+    "size": 140693,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "LevelUpDiag_SemantiK-Architect",
+    "archive_member": "smartdump/LevelUpDiag_SemantiK-Architect_Code_snapshot.zip",
+    "size": 144008,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "MediKristal-LevelUpDiag",
+    "archive_member": "smartdump/MediKristal-LevelUpDiag_Code_snapshot.zip",
+    "size": 147074,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "MediKristal",
+    "archive_member": "smartdump/MediKristal_Code_snapshot.zip",
+    "size": 607362,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Mediatheque-blank",
+    "archive_member": "smartdump/Mediatheque-blank_Code_snapshot.zip",
+    "size": 98207,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Mediatheque",
+    "archive_member": "smartdump/Mediatheque_Code_snapshot.zip",
+    "size": 2397038,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Orgo-Worlds",
+    "archive_member": "smartdump/Orgo-Worlds_Code_snapshot.zip",
+    "size": 513073,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Orgo",
+    "archive_member": "smartdump/Orgo_Code_snapshot.zip",
+    "size": 823778,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "RAPPORTS_1",
+    "archive_member": "smartdump/RAPPORTS_1_Code_snapshot.zip",
+    "size": 2340722,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "SemantiK-Architect",
+    "archive_member": "smartdump/SemantiK-Architect_Code_snapshot.zip",
+    "size": 544158,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "SemantiK_Runtime_Orchestrator",
+    "archive_member": "smartdump/SemantiK_Runtime_Orchestrator_Code_snapshot.zip",
+    "size": 118083,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "SenTient",
+    "archive_member": "smartdump/SenTient_Code_snapshot.zip",
+    "size": 2005131,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Skope",
+    "archive_member": "smartdump/Skope_Code_snapshot.zip",
+    "size": 1264689,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "Spek",
+    "archive_member": "smartdump/Spek_Code_snapshot.zip",
+    "size": 1365255,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "UCKK-Assets",
+    "archive_member": "smartdump/UCKK-Assets_Code_snapshot.zip",
+    "size": 912637,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "UCKK-Ops-Console",
+    "archive_member": "smartdump/UCKK-Ops-Console_Code_snapshot.zip",
+    "size": 431536,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "diK",
+    "archive_member": "smartdump/diK_Code_snapshot.zip",
+    "size": 1451774,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "initkoa-docs",
+    "archive_member": "smartdump/initkoa-docs_Code_snapshot.zip",
+    "size": 159331,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "kOA-Digital-Ecosystem-GitHub-Audit",
+    "archive_member": "smartdump/kOA-Digital-Ecosystem-GitHub-Audit_Code_snapshot.zip",
+    "size": 20913853,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "kOA-Digital-Ecosystem",
+    "archive_member": "smartdump/kOA-Digital-Ecosystem_Code_snapshot.zip",
+    "size": 796237,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "kOA-Doc-Server",
+    "archive_member": "smartdump/kOA-Doc-Server_Code_snapshot.zip",
+    "size": 770224,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "kOA-Linux-Koali",
+    "archive_member": "smartdump/kOA-Linux-Koali_Code_snapshot.zip",
+    "size": 8050737,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  },
+  {
+    "repo": "kOADiag",
+    "archive_member": "smartdump/kOADiag_Code_snapshot.zip",
+    "size": 5761181,
+    "status": "selected-source dossier",
+    "decision": "use owner dossier"
+  },
+  {
+    "repo": "kristal-public",
+    "archive_member": "smartdump/kristal-public_Code_snapshot.zip",
+    "size": 107318695,
+    "status": "inventory only; not assessed for adoption",
+    "decision": "no dependency admitted by this update; review when concrete capability need arises"
+  }
+]

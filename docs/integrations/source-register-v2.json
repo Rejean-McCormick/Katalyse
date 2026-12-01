@@ -1,0 +1,582 @@
+[
+  {
+    "id": "SRC2-001",
+    "repo": "Kristal-Framework",
+    "archive": "znapshot_Kristal-Framework_11301557.zip",
+    "path": "VERSION",
+    "sha256": "29dd7fcfe48675b24cfdf5cc8100d55efe725c376f1b04298cc7a8b196faceb1",
+    "bytes": 15,
+    "use": "Baseline is 11.0.0-draft.4, not a production certification.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-002",
+    "repo": "Kristal-Framework",
+    "archive": "znapshot_Kristal-Framework_11301557.zip",
+    "path": "VALIDATION_DRAFT4.md",
+    "sha256": "bfa262af3d66442f50898a7d502ca892c9a0561004ddf8227263758f213143cf",
+    "bytes": 2721,
+    "use": "Local suite and synthetic diK cross-test do not qualify actual diK scale or whole ecosystem.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-003",
+    "repo": "Kristal-Framework",
+    "archive": "znapshot_Kristal-Framework_11301557.zip",
+    "path": "docs/03_CORE_INVARIANTS.md",
+    "sha256": "d932df4d654a20cf18dcb85bfcafc875a057721ea4e5d9aefbad17213e275444",
+    "bytes": 2083,
+    "use": "Separate logical artifact, representation, validation and recognition.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-004",
+    "repo": "Kristal-Framework",
+    "archive": "znapshot_Kristal-Framework_11301557.zip",
+    "path": "docs/09_DERIVATIONS_AND_REPRODUCIBILITY.md",
+    "sha256": "0ba50f2508c735be6a7f274ef2352dffd99f636d5e94d7ebc008ce506d03e31a",
+    "bytes": 3587,
+    "use": "Exact inputs, parameters, transform and environment; derivation is computational not epistemic.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-005",
+    "repo": "Kristal-Framework",
+    "archive": "znapshot_Kristal-Framework_11301557.zip",
+    "path": "spec/v11/01-core-spec/kristal-v11-core-spec.md",
+    "sha256": "251cdfc11c09439845b9eac3ab6ae44018e1f8ca6e624ff68543bcda9a3d1442",
+    "bytes": 3337,
+    "use": "Namespace-scoped KQ/KP/KA/KS; labels and external Q/P distinct; accepted crosswalk required.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-006",
+    "repo": "Daat",
+    "archive": "SMARTDUMP/smartdump/Daat_Code_snapshot.zip",
+    "path": "docs/03-ARCHITECTURE.md",
+    "sha256": "3227af2c27d44433a2f7d2145bb87da51a8ef0595a7d7fd59efd4512e60f0713",
+    "bytes": 6940,
+    "use": "Mapping, admission and connector boundary; generalized participation is a proposed direction.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-007",
+    "repo": "Daat",
+    "archive": "SMARTDUMP/smartdump/Daat_Code_snapshot.zip",
+    "path": "docs/25-SOURCE-CUSTODY-BOUNDARY.md",
+    "sha256": "623cb8166eeb0696b72b1fb62e6d7269311184cb846071be34b1164d918f1ecb",
+    "bytes": 3756,
+    "use": "Skope acquisition / Médiathèque custody; accepted receipt not read permission; no adopted generic source profile.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-008",
+    "repo": "Daat",
+    "archive": "SMARTDUMP/smartdump/Daat_Code_snapshot.zip",
+    "path": "docs/pont-information/02-ARCHITECTURE-ET-RESPONSABILITES.md",
+    "sha256": "becddcb95d76e7408ec20d82726dcc8183f1945aa5a7324d96ef9ba720617197",
+    "bytes": 6338,
+    "use": "Context bundle workflow separate from Kristal publication.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-009",
+    "repo": "Daat",
+    "archive": "SMARTDUMP/smartdump/Daat_Code_snapshot.zip",
+    "path": "docs/pont-information/IMPLEMENTATION-0.5.0.md",
+    "sha256": "b8441d74cc46acffb6aaef80055d0ecef3088f6adb990dc2c291a501c16048a2",
+    "bytes": 8070,
+    "use": "Implementation status of information bridge; registry does not prove every connector works.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-010",
+    "repo": "Daat",
+    "archive": "SMARTDUMP/smartdump/Daat_Code_snapshot.zip",
+    "path": "docs/pont-information/04-REGISTRE-89-PLATEFORMES.md",
+    "sha256": "9fe437a387f72ce08a35136c81ac981388376ca05089504782d0d8ef54a448cf",
+    "bytes": 111847,
+    "use": "Search-profile inventory; not 89 qualified integrations.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-011",
+    "repo": "Konfid",
+    "archive": "znapshot_konfid_11301631.zip",
+    "path": "docs/AUTH.md",
+    "sha256": "bf8e1ecfddb30724b27b7ec37e44f78ec24aba9fc2bc6e419bd66de6e50a33a7",
+    "bytes": 2016,
+    "use": "Federated identity and independent application sessions; Konfid does not collect passwords.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-012",
+    "repo": "Konfid",
+    "archive": "znapshot_konfid_11301631.zip",
+    "path": "docs/ARCHITECTURE.md",
+    "sha256": "c2215d88725a5bba0109e49bfa42b56e6b7679be116bc4b47961bd21e8f57032",
+    "bytes": 1523,
+    "use": "Security responsibilities and separation.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-013",
+    "repo": "Konfid",
+    "archive": "znapshot_konfid_11301631.zip",
+    "path": "docs/BRANCH08_POLICY_BRIDGE.md",
+    "sha256": "c1d599a6fa5874a5b205e61b88618c422abe859e5ce9d4e8439c35647d636825",
+    "bytes": 3028,
+    "use": "SPEC_DECISION_REQUIRED for HTTP evaluate versus typed policy interface.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-014",
+    "repo": "Konfid",
+    "archive": "znapshot_konfid_11301631.zip",
+    "path": "docs/THREAT_MODEL.md",
+    "sha256": "12c4ec440fb61f940cde91d72469c9d8438ae8b39a1cd08b9716fa3a0d43ae40",
+    "bytes": 1135,
+    "use": "Threat assumptions and response boundaries.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-015",
+    "repo": "Interaction-Kernel",
+    "archive": "interaction_kernel_Code_snapshot(5).zip",
+    "path": "docs/adrs/ADR-IK-05-operational-state-artifact-boundary.md",
+    "sha256": "1eb8e45f78389b93a8a9208e4ba642f4ef24e6aa118f1907a1572f616c4956f0",
+    "bytes": 2325,
+    "use": "Owner commit, immutable export and artifact reference; no cross-owner writes.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-016",
+    "repo": "Interaction-Kernel",
+    "archive": "interaction_kernel_Code_snapshot(5).zip",
+    "path": "docs/adrs/ADR-IK-07-daat-kristal-v7-boundary.md",
+    "sha256": "1b08ef839cb14b8d3a79283ade52dffd83a65a28e9c0721e4116af7bfbfbc9ca",
+    "bytes": 1910,
+    "use": "DaaT front of Kristal/Kristall; v7 design and portable v6 surface.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-017",
+    "repo": "Interaction-Kernel",
+    "archive": "interaction_kernel_Code_snapshot(5).zip",
+    "path": "contracts/profiles/index.json",
+    "sha256": "577dfccaca33d131c4feb0a87841a964e53a6af4660630995dcc640c561ea6ef",
+    "bytes": 1238,
+    "use": "Catalog of present profiles, not a Katalyse profile.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-018",
+    "repo": "Interaction-Kernel",
+    "archive": "interaction_kernel_Code_snapshot(5).zip",
+    "path": "docs/security-authority.md",
+    "sha256": "643a26670caae4197ca483248708d8fe68fa43accdb2c67ed4c6d5ee9b8b58dd",
+    "bytes": 468,
+    "use": "Authority is not owned by IK.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-019",
+    "repo": "Orgo",
+    "archive": "SMARTDUMP/smartdump/Orgo_Code_snapshot.zip",
+    "path": "docs/Technical-Reference/v3/3-Orgo v3 - Task Case and Workflow Contract.md",
+    "sha256": "07b9e69fd6c1d2d96afa0e17a0d9ee91d031d7f8fc4b9e82031864cc681778ed",
+    "bytes": 6121,
+    "use": "Case/Task/workflow and lifecycle ownership.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-020",
+    "repo": "Orgo",
+    "archive": "SMARTDUMP/smartdump/Orgo_Code_snapshot.zip",
+    "path": "docs/Technical-Reference/CONTRACTS.md",
+    "sha256": "4f4abf508b94a7b14fc1b25e9062a771233ba2ea4d483869fd465e248d0d5fa6",
+    "bytes": 8395,
+    "use": "Consumer contracts must follow owner definitions.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-021",
+    "repo": "SemantiK-Architect",
+    "archive": "SMARTDUMP/smartdump/SemantiK-Architect_Code_snapshot.zip",
+    "path": "docs/reference/MATHKRISTAL_FORMULA_IR_PROJECTION.md",
+    "sha256": "895e6228ff217e091fe8c5939963e04e58c066d0daf4a7101616c84a6f72f4f4",
+    "bytes": 1627,
+    "use": "Formula IR terminates at ACL; exact anchor and source references; no mathematical truth inference.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-022",
+    "repo": "SemantiK-Architect",
+    "archive": "SMARTDUMP/smartdump/SemantiK-Architect_Code_snapshot.zip",
+    "path": "docs/reference/INFORMATH_MATH_REALIZATION.md",
+    "sha256": "bccf503d02a729cbcd2343eceb808042a744627030bf0e5844958a23a0124685",
+    "bytes": 1633,
+    "use": "Math realization is governed by runtime profile.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-023",
+    "repo": "SemantiK-Architect",
+    "archive": "SMARTDUMP/smartdump/SemantiK-Architect_Code_snapshot.zip",
+    "path": "docs/02_ARCHITECTURE_LOCK.md",
+    "sha256": "b4de94c957c65979931bcf07cdc50da27c6becdbfe52640e3db63552de074f73",
+    "bytes": 5265,
+    "use": "Canonical semantic architecture and realization boundaries.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-024",
+    "repo": "diK",
+    "archive": "SMARTDUMP/smartdump/diK_Code_snapshot.zip",
+    "path": "README.md",
+    "sha256": "de3347041c51c928a458a4ed1c46b01a49c6991909a21850b4a1e38dc1afe2ce",
+    "bytes": 27106,
+    "use": "V6 target and historical alpha evidence; local-first, lexical labels separate from KQ/KP identity.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-025",
+    "repo": "diK",
+    "archive": "SMARTDUMP/smartdump/diK_Code_snapshot.zip",
+    "path": "docs/ARCHITECTURE_CIBLE_V6.md",
+    "sha256": "fe667b6ec71b94e17d067e195cbecd363cda9fe2f61f966429bf261ccf788356",
+    "bytes": 12255,
+    "use": "Language data architecture and active contract boundaries.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-026",
+    "repo": "Ekole",
+    "archive": "SMARTDUMP/smartdump/Ekole_Code_snapshot.zip",
+    "path": "docs/architecture-collaborative/01_CARTOGRAPHIE_ET_AUTORITES.md",
+    "sha256": "7f85fdaef0fe26f4955e1ac71ddb568fa32c0ce7172d996403a77372015a7954",
+    "bytes": 7263,
+    "use": "Explicit unique owner and ProjectTask versus Orgo Task distinction.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-027",
+    "repo": "Ekole",
+    "archive": "SMARTDUMP/smartdump/Ekole_Code_snapshot.zip",
+    "path": "docs/architecture-collaborative/06_CONTRATS_ET_EVENEMENTS.md",
+    "sha256": "d75a67502293d5f5eb121eafa5205d1680f2bf7b8fbcddb06b4f1a6847c00269",
+    "bytes": 6793,
+    "use": "Correspondence contracts and events; integration is not assumed complete.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-028",
+    "repo": "UCKK-Assets",
+    "archive": "SMARTDUMP/smartdump/UCKK-Assets_Code_snapshot.zip",
+    "path": "README.md",
+    "sha256": "d89b579921d9408b487442ae0dec85f51a2ae89f930433aca932f7813de16b0b",
+    "bytes": 21348,
+    "use": "Public pedagogical and institutional asset scope, not application code or accredited status.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-029",
+    "repo": "Koali-Spaces",
+    "archive": "SMARTDUMP/smartdump/Koali-Spaces_Code_snapshot.zip",
+    "path": "docs/02-architecture/01-authority-boundaries.md",
+    "sha256": "ade0566733687e63a328adbad539ee94c8daae73d894d3fdbb0ed8ecfff125cb",
+    "bytes": 844,
+    "use": "Shell/routing versus owner business state and capability checks.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-030",
+    "repo": "Koali-Spaces",
+    "archive": "SMARTDUMP/smartdump/Koali-Spaces_Code_snapshot.zip",
+    "path": "docs/06-surface-layer/01-core-architecture/08-public-descriptor-data-minimization.md",
+    "sha256": "f5fb117d0455464f8d8b6d47605f7ca8a8ad9d827a62a05ee3e44258ae541afd",
+    "bytes": 892,
+    "use": "Public descriptor excludes control/lifecycle endpoints and secrets.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-031",
+    "repo": "Konnaxion-Worlds",
+    "archive": "Konnaxion_Worlds_Code_snapshot(7).zip",
+    "path": "docs/Technical-Reference/Worlds/04_DATA_OWNERSHIP_MATRIX.md",
+    "sha256": "565b72d39fbbf2e08dd592299712c55843fd7df86a9a39a60ce25604aa91fac2",
+    "bytes": 4257,
+    "use": "World data ownership and isolation.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-032",
+    "repo": "Konnaxion-Worlds",
+    "archive": "Konnaxion_Worlds_Code_snapshot(7).zip",
+    "path": "docs/Technical-Reference/Worlds/06_RUNTIME_CONTEXT_AND_ROUTING.md",
+    "sha256": "667453a2b3339ab230ccb327d49cc9c1caf216c78cf010afc723b085bea40526",
+    "bytes": 4750,
+    "use": "Explicit runtime context and routing.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-033",
+    "repo": "Konnaxion-Worlds",
+    "archive": "Konnaxion_Worlds_Code_snapshot(7).zip",
+    "path": "backend/konnaxion/worlds/services/provisioning.py",
+    "sha256": "e9e1e5210b42dba7ba8b416aec298619747d24339ad8171f08e6eab62561bbf7",
+    "bytes": 16975,
+    "use": "Native Konnaxion app provisioning includes existing Keen Konnect.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-034",
+    "repo": "kOA-Digital-Ecosystem",
+    "archive": "kOA_Digital_Ecosystem_Code_snapshot(8).zip",
+    "path": "docs/2-Technical-Reference/10-system/authority-map.md",
+    "sha256": "63999be129f3a13e1f393470acadc7cc28182878836b0dc643cc83f4b06590e1",
+    "bytes": 9738,
+    "use": "Authorities and boundaries.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-035",
+    "repo": "kOA-Digital-Ecosystem",
+    "archive": "kOA_Digital_Ecosystem_Code_snapshot(8).zip",
+    "path": "docs/2-Technical-Reference/40-integration/contract-map.md",
+    "sha256": "77c00fc69e4fbe9f1b424d4091a75331dc41c643bd25a9bdcecef6087afd02d2",
+    "bytes": 10041,
+    "use": "Owner contracts and ecosystem map.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-036",
+    "repo": "kOA-Digital-Ecosystem",
+    "archive": "kOA_Digital_Ecosystem_Code_snapshot(8).zip",
+    "path": "docs/2-Technical-Reference/40-integration/identity-oidc/identity-model.md",
+    "sha256": "96627861c5dbc17aae4d2946209e470d34fba8df30570b17ff89d7f5448ff6f6",
+    "bytes": 1215,
+    "use": "Canonical identity model.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-037",
+    "repo": "kOA-Digital-Ecosystem",
+    "archive": "kOA_Digital_Ecosystem_Code_snapshot(8).zip",
+    "path": "docs/2-Technical-Reference/40-integration/identity-oidc/standalone-resilience.md",
+    "sha256": "068ec7c5e100d02e0b99d9461a3f599b05c7eaa3f916823e938cfd79131d169f",
+    "bytes": 1218,
+    "use": "Standalone resilience and identity behavior.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-038",
+    "repo": "Konnaxion-Capsule-Manager",
+    "archive": "Konnaxion_Capsule_Manager_Code_snapshot(4).zip",
+    "path": "docs/DOC-23_Capsule_Installed_Artifact_and_Composition_Contract.md",
+    "sha256": "7151839bcedd8407562ce67c5cb36e39a78e8aa2911c3195f38e0aadbb6236d0",
+    "bytes": 10519,
+    "use": "Product/composition descriptor and artifact lifecycle.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-039",
+    "repo": "Konnaxion-Capsule-Manager",
+    "archive": "Konnaxion_Capsule_Manager_Code_snapshot(4).zip",
+    "path": "docs/BRANCH08_RELEASE_ADMISSION.md",
+    "sha256": "bea13bd8c3549df1505345dad8f539b712e3c593bab42b86a71ebb8032af867f",
+    "bytes": 2702,
+    "use": "Release admission gate.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-040",
+    "repo": "kOADiag",
+    "archive": "kOADiag_Code_snapshot(2).zip",
+    "path": "docs/en/INTEGRATIONS.md",
+    "sha256": "848870aa3bc5e79ab1f1844124a8b800af312aa6c5f25cc558dcdba6e7b05c3f",
+    "bytes": 4637,
+    "use": "Integration and evidence workflow.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-041",
+    "repo": "kOADiag",
+    "archive": "kOADiag_Code_snapshot(2).zip",
+    "path": "koa_ecosystem_diag/references/native-validations.v1.json",
+    "sha256": "551b00f84b6f85e907cd80b2d3a51b6c085154c7cb0a92f024d8e80375da3b49",
+    "bytes": 10992,
+    "use": "Native suite registry.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-042",
+    "repo": "kOADiag",
+    "archive": "kOADiag_Code_snapshot(2).zip",
+    "path": "koa_ecosystem_diag/references/repositories.json",
+    "sha256": "89065c60dd153a7056c4c03c2997f0aca9ad43c3c45c5771297d0d2fd671bc30",
+    "bytes": 13710,
+    "use": "Repository inventory projection.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-043",
+    "repo": "KonnaxionDiag",
+    "archive": "KonnaxionDiag_Code_snapshot(4).zip",
+    "path": "docs/BRANCH08_STRICT_RELEASE_VERIFICATION.md",
+    "sha256": "a7b6b38d8f5758268b5dd3d30fbe26f7f1852750f9a056b97e4c7872b8b0c822",
+    "bytes": 1867,
+    "use": "Strict verification boundary.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-044",
+    "repo": "KonnaxionDiag",
+    "archive": "KonnaxionDiag_Code_snapshot(4).zip",
+    "path": "profiles/security/levels/s04_app_production.py",
+    "sha256": "16efb5420fffad9cb45c9c1b71a259a2096fd7451f2e1ce5ca737289e1b1c97b",
+    "bytes": 25977,
+    "use": "Existing checks reference native Keen Konnect code.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-045",
+    "repo": "Konnaxion",
+    "archive": "Konnaxion_Code_snapshot(8).zip",
+    "path": "backend/konnaxion/keenkonnect/models.py",
+    "sha256": "ab7565844daf46e0ff98c5bedab2fdd9f70809c42cd310e852f47f602898a32b",
+    "bytes": 4893,
+    "use": "Current native project, resource, task, team and rating model; reference only under greenfield.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-046",
+    "repo": "Konnaxion",
+    "archive": "Konnaxion_Code_snapshot(8).zip",
+    "path": "backend/konnaxion/keenkonnect/api_views.py",
+    "sha256": "68a7d13b4eebcc7aa3df75f34ce84dbddea288f58c89dc98ea891170681e0a9b",
+    "bytes": 12027,
+    "use": "Current API shape is not a compatibility requirement.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-047",
+    "repo": "Konnaxion",
+    "archive": "Konnaxion_Code_snapshot(8).zip",
+    "path": "backend/konnaxion/keenkonnect/school_access.py",
+    "sha256": "dfaf8d369ce10d83b4bc403f68a5ebd62bf13f99e07120fca2b97e73071933e3",
+    "bytes": 1686,
+    "use": "Existing specialized privacy checks; do not infer universal project security.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-048",
+    "repo": "Kristal-Manager",
+    "archive": "SMARTDUMP/smartdump/Kristal-Manager_Code_snapshot.zip",
+    "path": "docs/02-architecture/frontieres-et-ports.md",
+    "sha256": "0208f9c32704a71945441206969082f622844e331eb3b32247f8f1b2ab05cbe9",
+    "bytes": 2325,
+    "use": "Proposed ports distinguish observations/classification from canonical authoring; no exit-0 qualification.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-049",
+    "repo": "Kristalizer",
+    "archive": "SMARTDUMP/smartdump/Kristalizer_Code_snapshot.zip",
+    "path": "README.md",
+    "sha256": "871650996d7a2880d0b882a833ed1a9f181a4ed2456d5abe68c0e842fc5ce3c0",
+    "bytes": 7399,
+    "use": "Approval-backed crosswalk and copy-based Kit builds; activation local, no automatic semantic identity creation.",
+    "scope": "selected source, not execution evidence"
+  },
+  {
+    "id": "SRC2-050",
+    "repo": "Keen Konnect specification",
+    "archive": null,
+    "path": "Konstruct (Project Collaboration Spaces) - first sub-module under keenKonnect.md",
+    "sha256": "7d6797a4990341fb3a192eaa0028ffaa1ee914be2fbd3ca5e7756237125d439b",
+    "bytes": 5496,
+    "use": "High-level collaboration model and services; existing routes/migrations nonbinding.",
+    "scope": "selected supplied specification"
+  },
+  {
+    "id": "SRC2-051",
+    "repo": "Keen Konnect specification",
+    "archive": null,
+    "path": "Stockage (Secure Repository & Versioned Storage) - second sub-module under keenKonnect.md",
+    "sha256": "e99819e876a36e7f6c00147cd9e44cad8efb199ab06d899a224f10b1b7366cc8",
+    "bytes": 5100,
+    "use": "Resource versioning, permissions, storage and search boundaries.",
+    "scope": "selected supplied specification"
+  },
+  {
+    "id": "SRC2-052",
+    "repo": "Keen Konnect specification",
+    "archive": null,
+    "path": "keenKonnect-kompendio-v1.md(1).md",
+    "sha256": "963cbdf59802313cc32f201c5eb90a3d302c75bc1a585073d1316cde076bc061",
+    "bytes": 16632,
+    "use": "Platform-level registry, assessment, evidence gates, stacks and packs.",
+    "scope": "selected supplied specification"
+  },
+  {
+    "id": "SRC2-053",
+    "repo": "Keen Konnect specification",
+    "archive": null,
+    "path": "keenKonnect-kintsugi-upgrade-v1.md(1).md",
+    "sha256": "0ccae8e9722335334564426d845d785ec1c987eaa0e76ae35ecaacb071d20015",
+    "bytes": 10359,
+    "use": "Five assembly contracts, annex/mimic, portability and no dual truth.",
+    "scope": "selected supplied specification"
+  },
+  {
+    "id": "SRC2-054",
+    "repo": "External-research",
+    "archive": "Science_Silk_Road.zip",
+    "path": "Science_Silk_Road/science_silk_road/docs/04-capability-trajectories.md",
+    "sha256": "eba796c8a7568a53d1bc403e4d9921312c758baf76d89325f682fcfa8e9f0499",
+    "bytes": 3502,
+    "use": "Capability and dependency vectors, no automatic causation.",
+    "scope": "research inspiration, not product affiliation"
+  },
+  {
+    "id": "SRC2-055",
+    "repo": "External-research",
+    "archive": "Science_Silk_Road.zip",
+    "path": "Science_Silk_Road/science_silk_road/docs/05-authority-provenance-transitions.md",
+    "sha256": "3c718624d3c11aa7346f8f7e338762c378ce9c213adf44e121999ae14075c7bd",
+    "bytes": 3888,
+    "use": "Transition integrity, authority and provenance.",
+    "scope": "research inspiration, not product affiliation"
+  },
+  {
+    "id": "SRC2-056",
+    "repo": "External-research",
+    "archive": "Science_Silk_Road.zip",
+    "path": "Science_Silk_Road/science_silk_road/docs/12-articulation-architecture.md",
+    "sha256": "97297c4e851137bb7b1d10eb38d3b272edea15f722675711536bed5f011d8a0a",
+    "bytes": 5349,
+    "use": "Articulation, useful centrality and terminal dependency.",
+    "scope": "research inspiration, not product affiliation"
+  },
+  {
+    "id": "SRC2-057",
+    "repo": "External-research",
+    "archive": "Science_Silk_Road.zip",
+    "path": "Science_Silk_Road/science_silk_road/docs/13-pressure-test-method.md",
+    "sha256": "e42432cd7412d95875b41ade629803b63fe2132e01ab3f96447040de25cbe713",
+    "bytes": 3296,
+    "use": "Falsifiability and counterexamples.",
+    "scope": "research inspiration, not product affiliation"
+  },
+  {
+    "id": "SRC2-058",
+    "repo": "External-research",
+    "archive": "Science_Silk_Road.zip",
+    "path": "Science_Silk_Road/science_silk_road/docs/09-research-design.md",
+    "sha256": "81ecf54022508c57602cf867f0155ed517b8c47ae4a0707a69e15ab846948060",
+    "bytes": 5575,
+    "use": "Research design and evidence boundaries.",
+    "scope": "research inspiration, not product affiliation"
+  }
+]

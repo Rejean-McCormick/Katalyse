@@ -1,0 +1,14 @@
+{
+  "status": "candidate-only",
+  "admission_rule": "No package is enabled by this inventory. Verify license, pin digest, qualify owner contracts and approve deployment first.",
+  "lanes": [
+    {"studio":"research","tools":["Zotero","Etherpad","HedgeDoc","Open Journal Systems"]},
+    {"studio":"engineering","tools":["FreeCAD","OpenSCAD","KiCad","OpenFOAM","Elmer","CalculiX"]},
+    {"studio":"laboratory","tools":["eLabFTW","openBIS"]},
+    {"studio":"fabrication","tools":["InvenTree","Part-DB"]},
+    {"studio":"data","tools":["JupyterHub","JupyterLab","R","Julia","Python","Galaxy","Nextflow","ParaView","QGIS"]},
+    {"studio":"validation","tools":["InvenioRDM","Dataverse","Gitea","Forgejo"]},
+    {"studio":"explorer","tools":["OpenSearch"]},
+    {"studio":"exchange","tools":[]}
+  ]
+}

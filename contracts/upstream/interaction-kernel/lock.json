@@ -1,0 +1,146 @@
+{
+  "source": "interaction_kernel_Code_snapshot(5).zip",
+  "purpose": "Read-only inspection and conformance. No profile adoption.",
+  "files": [
+    {
+      "path": "contracts/profiles/index.json",
+      "sha256": "577dfccaca33d131c4feb0a87841a964e53a6af4660630995dcc640c561ea6ef"
+    },
+    {
+      "path": "contracts/profiles/konnaxion-orgo/accountability.impact.publish/1.0.0/payload.schema.json",
+      "sha256": "7dacb9e343e50214883b043e27face6162552c6a5720d0025555da34b9c4fbdd"
+    },
+    {
+      "path": "contracts/profiles/konnaxion-orgo/accountability.impact.publish/1.0.0/profile.json",
+      "sha256": "c6d63b950bed916fe7b720516c298bb17f58b700a1aff1bc6dd8359c537d06d1"
+    },
+    {
+      "path": "contracts/profiles/konnaxion-orgo/governance.decision.execute/1.0.0/payload.schema.json",
+      "sha256": "b3a5464b3aa8542ba1cf11957f9519272d92c36e5fd4fa66b0f1d78a7441e685"
+    },
+    {
+      "path": "contracts/profiles/konnaxion-orgo/governance.decision.execute/1.0.0/profile.json",
+      "sha256": "6115cdb41434b3507e891e91b04e8f78c2f2fcdb2364122c9972f03a696ef463"
+    },
+    {
+      "path": "contracts/profiles/konnaxion-orgo/operational.reconsideration.recommended/1.0.0/payload.schema.json",
+      "sha256": "590e592d62e08a53e4de8700aca23cd72351a649c53f94c321768ff3c7693ae8"
+    },
+    {
+      "path": "contracts/profiles/konnaxion-orgo/operational.reconsideration.recommended/1.0.0/profile.json",
+      "sha256": "e20a37ff621ae0ae41be28c7e1d89aee5e64a774f2fab4cc5ce9330e84791c46"
+    },
+    {
+      "path": "contracts/profiles/kristal/knowledge.distribution.request/1.0.0/payload.schema.json",
+      "sha256": "ee55ecb88d958489937a6e42146b4611e5508e0da566bdc26c566c79ec88c0b5"
+    },
+    {
+      "path": "contracts/profiles/kristal/knowledge.distribution.request/1.0.0/profile.json",
+      "sha256": "1f4c592fd3ff2d2cab6d476cb232d7dfbc140df5428ba9fccb99047353178ff5"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.artifact.ready/1.0.0/payload.schema.json",
+      "sha256": "2cafa8dd0b5de0048513a9366fffcdd7e23876be464cc3f957a866159fe4d7bb"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.artifact.ready/1.0.0/profile.json",
+      "sha256": "bf4d43e9623c7f9a2eaa4611eebb29578e8a7510cf8963ada120c32f1fb2ef3f"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.artifact.ready/2.0.0/payload.schema.json",
+      "sha256": "6bfe4b7cdc22cbf87f03fccb674d0d659782d15407e91ef6e402ed368b56ecee"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.artifact.ready/2.0.0/profile.json",
+      "sha256": "465ec4208ba38780dc6ad19d0726f896cfa9326dabfd1c6c5a9ed81c3a74542b"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.build.request/1.0.0/payload.schema.json",
+      "sha256": "93d6f254e8b4c87333accddc5f460ba87bc6e7aba0c2f3c8ef0b192596b2c1a4"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.build.request/1.0.0/profile.json",
+      "sha256": "776d192b1baae235da4735db9ea5882959989f4c864996875d7cb97fe463902b"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.build.request/2.0.0/payload.schema.json",
+      "sha256": "b489fa0107abacc98c386b4dccd5269ef18217e27444873021ea90644f42704f"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.build.request/2.0.0/profile.json",
+      "sha256": "a7db0dab9e3833958419047196c5c72d65104f7db3c65ce4834823072299a946"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.publication.available/1.0.0/payload.schema.json",
+      "sha256": "864eef192ccfbb67b7a2bd93601088041a0f2d5ded65ea5274b7db606d16e41d"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.publication.available/1.0.0/profile.json",
+      "sha256": "2c5594bc13123bfbde6ff834cd4240fe15663a569d7b74b8e2af634eb94a5abb"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.publication.request/1.0.0/payload.schema.json",
+      "sha256": "a8f5f8fd0262e0332a1159342f0081ff0407b30cc372f78280638e48800ea5c1"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.publication.request/1.0.0/profile.json",
+      "sha256": "7078f2a9bc120ac4b2440328148741980eeaff5657d3b3014274c353e6f79dfb"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.publication.revoke.request/1.0.0/payload.schema.json",
+      "sha256": "793e51bfd7d6ec0c92cb52d8c15038948dc449e89e4264f99e7f62c9ad5b0847"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.publication.revoke.request/1.0.0/profile.json",
+      "sha256": "9ef56afc631c7e140ea8196d3040d56435e9ce409531b3193d01541a4ca07c26"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.publication.revoked/1.0.0/payload.schema.json",
+      "sha256": "6710b746eab6025c9f0ce159c4a90229c21a0dc387b7a34204747931948b499d"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.publication.revoked/1.0.0/profile.json",
+      "sha256": "c2e31ae81030072089ca685ca00fe82647650992a632181d6680da6cc04bfbe6"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.revision.request/1.0.0/payload.schema.json",
+      "sha256": "cefcce39c2c0d99a7dc92682fa4bf7af1cc013938c5c2ea69f8061a0f73324e3"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.revision.request/1.0.0/profile.json",
+      "sha256": "1cedcdccc325e5016f1a7fed758a4535962614c1b1423ff6d6af83bcfad5821c"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.revision.request/2.0.0/payload.schema.json",
+      "sha256": "5e64307579f36370b8fe89b81b2f3a0437469611ce34cffe2c0ae91758eab836"
+    },
+    {
+      "path": "contracts/profiles/kristal/kristal.revision.request/2.0.0/profile.json",
+      "sha256": "8f9e197b3712a8ba2e95bb1c204cc96c648e5f73fb6945d88c489cc52d8177e9"
+    },
+    {
+      "path": "contracts/schemas/artifact-ref.schema.json",
+      "sha256": "e423bbf0cb20c7c464f41cb22308bfd23a231c251a4c276ad10b0b2649c82369"
+    },
+    {
+      "path": "contracts/schemas/envelope.schema.json",
+      "sha256": "1584ab44ec27e8a99fa64927a0cd72d520d0fe6a12df3ceac43001cf818b7d9e"
+    },
+    {
+      "path": "contracts/schemas/export-manifest.schema.json",
+      "sha256": "d49729d03fbf4d8d16f4ef25e3a0595be3d0acc7664c3eb767ea462d70dba789"
+    },
+    {
+      "path": "contracts/schemas/profile.schema.json",
+      "sha256": "5d0e1a7edb62eb8020683b3789bfe3f96c14db80edcf796f67b31005b20187af"
+    },
+    {
+      "path": "contracts/schemas/query-result.schema.json",
+      "sha256": "749f9707d820870d52ab2ad17ea7c077e33183d685308ead28b39127af96f47e"
+    },
+    {
+      "path": "contracts/schemas/receipt.schema.json",
+      "sha256": "f3abe499b1cc5cb847afab55adb05966693d3cd230f6450727b9ed0a0ee39e26"
+    }
+  ]
+}

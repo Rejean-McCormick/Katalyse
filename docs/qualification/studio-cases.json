@@ -1,0 +1,626 @@
+[
+  {
+    "id": "QC-01-01",
+    "requirement_ids": [
+      "KAT2-01-01"
+    ],
+    "given": "Submit a confirmatory result with a changed protocol after data collection.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "The original pinned protocol remains; the new analysis is labelled post hoc and no preregistration is backdated.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-01-02",
+    "requirement_ids": [
+      "KAT2-01-02"
+    ],
+    "given": "Attempt to start an applicable study using an expired ethics decision.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Start is rejected with POLICY_DENIED or APPROVAL_REQUIRED; no run is created.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-01-03",
+    "requirement_ids": [
+      "KAT2-01-03"
+    ],
+    "given": "Submit a null claim with an uncertainty interval and competing evidence.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "It remains discoverable to authorized users and review records do not convert it to a positive finding.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-02-01",
+    "requirement_ids": [
+      "KAT2-02-01"
+    ],
+    "given": "Apply a design change affecting a verified requirement.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Old finding remains valid only for its pinned baseline; current verification is marked stale.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-02-02",
+    "requirement_ids": [
+      "KAT2-02-02"
+    ],
+    "given": "Import a model with unknown units.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "No engineering baseline is approved without explicit resolution; loss report is visible.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-02-03",
+    "requirement_ids": [
+      "KAT2-02-03"
+    ],
+    "given": "Record a nonconverged computation.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "No automatic requirement pass; partial output is labelled diagnostic.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-03-01",
+    "requirement_ids": [
+      "KAT2-03-01"
+    ],
+    "given": "Prepare a run with an expired instrument calibration.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Run cannot become ready; exact failing prerequisite is displayed.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-03-02",
+    "requirement_ids": [
+      "KAT2-03-02"
+    ],
+    "given": "Correct a recorded measurement.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Original and correction remain linked, and downstream analyses pin the chosen revision.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-03-03",
+    "requirement_ids": [
+      "KAT2-03-03"
+    ],
+    "given": "Lose connection during a read or effect.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Uncertain status is explicit; reconcile before retry and do not fabricate measurements.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-04-01",
+    "requirement_ids": [
+      "KAT2-04-01"
+    ],
+    "given": "Try to accept an unapproved substitute.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "As-built release is blocked until approved or explicitly rejected.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-04-02",
+    "requirement_ids": [
+      "KAT2-04-02"
+    ],
+    "given": "Retry after a reservation timeout.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Exactly one reservation or explicit reconciliation; no second stock decrement.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-04-03",
+    "requirement_ids": [
+      "KAT2-04-03"
+    ],
+    "given": "Finish an operation with failed inspection.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Build disposition is not accepted; rework or rejection is visible.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-05-01",
+    "requirement_ids": [
+      "KAT2-05-01"
+    ],
+    "given": "Attempt strong reproducibility with a mutable unpinned network input.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Strong claim rejected; explicit weaker profile or pinned input required.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-05-02",
+    "requirement_ids": [
+      "KAT2-05-02"
+    ],
+    "given": "Try cross-tenant read from worker.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Denied, no content exposed, minimized audit event.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-05-03",
+    "requirement_ids": [
+      "KAT2-05-03"
+    ],
+    "given": "Complete compute while Stockage is unavailable.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Compute succeeds but capture remains pending; no published manifest or ready claim.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-06-01",
+    "requirement_ids": [
+      "KAT2-06-01"
+    ],
+    "given": "Submit review of own claim under independent-review policy.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Approval denied; conflict and reason retained.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-06-02",
+    "requirement_ids": [
+      "KAT2-06-02"
+    ],
+    "given": "Report replication outside declared tolerance with insufficient evidence.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Result remains inconclusive or failed according to criteria, never auto-confirmed.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-06-03",
+    "requirement_ids": [
+      "KAT2-06-03"
+    ],
+    "given": "Retract a previously published claim.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Publication state changes through owner receipt; original permitted evidence remains linked.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-07-01",
+    "requirement_ids": [
+      "KAT2-07-01"
+    ],
+    "given": "One of three source connectors times out.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Two sources remain visible; the third is marked unavailable and coverage is partial.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-07-02",
+    "requirement_ids": [
+      "KAT2-07-02"
+    ],
+    "given": "Search for a term occurring only in another scope.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "No result, count, snippet or facet reveals it.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-07-03",
+    "requirement_ids": [
+      "KAT2-07-03"
+    ],
+    "given": "Two KQ entities share a label and one external Q candidate.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "No merge or exactMatch; reviewer sees distinct namespaces and evidence.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-08-01",
+    "requirement_ids": [
+      "KAT2-08-01"
+    ],
+    "given": "Two projects request the same exclusive resource interval.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Owner confirms at most one reservation; other receives conflict or alternate offer.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-08-02",
+    "requirement_ids": [
+      "KAT2-08-02"
+    ],
+    "given": "Attempt to start usage after agreement expiry.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Current authorization fails, reservation alone cannot grant access.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-08-03",
+    "requirement_ids": [
+      "KAT2-08-03"
+    ],
+    "given": "Compare baseline with no evidence to observed capability.",
+    "when": "Execute through the authorized workspace and applicable owner adapter.",
+    "then": "Missingness shown, not zero; no aggregate rank or automatic causal claim.",
+    "evidence": [
+      "request and redacted receipt",
+      "before/after native revision",
+      "audit correlation",
+      "owner evidence where applicable"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-01",
+    "requirement_ids": [
+      "KAT2-C-01"
+    ],
+    "given": "Two institutions have same local project label and one actor has membership only in the first.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "All workspace, event, search, capture, and owner references remain scope-bound; unauthorized records and counts undisclosed.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-02",
+    "requirement_ids": [
+      "KAT2-C-02"
+    ],
+    "given": "Replay same idempotency key with a different request hash.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "409 IDEMPOTENCY_CONFLICT; original record unchanged.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-03",
+    "requirement_ids": [
+      "KAT2-C-03"
+    ],
+    "given": "Two editors submit mutations against same revision.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "One commit, one 409; diff/reload available; no lost update.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-04",
+    "requirement_ids": [
+      "KAT2-C-04"
+    ],
+    "given": "Project member loses membership while tool session is open.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "New privileged effect denied; session/cache invalidated per adopted contract; no cross-owner rights inferred.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-05",
+    "requirement_ids": [
+      "KAT2-C-05"
+    ],
+    "given": "Client supplies unverified owner receipt reference for committed state.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "Reject transition; no durable artifact advertised.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-06",
+    "requirement_ids": [
+      "KAT2-C-06"
+    ],
+    "given": "Project is visible in two authorized World contexts with different policies.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "Each context is independently verified; no automatic authority merge.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-07",
+    "requirement_ids": [
+      "KAT2-C-07"
+    ],
+    "given": "A projected task is Orgo-owned.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "Konnaxion/Katalyse cannot independently edit task status; link to owner.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-08",
+    "requirement_ids": [
+      "KAT2-C-08"
+    ],
+    "given": "Repack identical logical artifact with new representation digest.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "Logical identity unchanged when verified, new representation distinguished.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-09",
+    "requirement_ids": [
+      "KAT2-C-09"
+    ],
+    "given": "Attempt to use Wikidata QID or label as canonical KQ.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "Reject semantic authoring; explicit reviewable crosswalk only.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-10",
+    "requirement_ids": [
+      "KAT2-C-10"
+    ],
+    "given": "IK delivery receipt arrives before owner commit.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "No published/committed status until verified owner receipt.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-11",
+    "requirement_ids": [
+      "KAT2-C-11"
+    ],
+    "given": "Production privileged effect cannot reach admitted policy or audit path.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "Fail closed; no permissive fallback.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-12",
+    "requirement_ids": [
+      "KAT2-C-12"
+    ],
+    "given": "Import pack with restricted data omitted and unresolved owner ref.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "Integrity verified; coverage partial; no claimed complete reproducibility.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-13",
+    "requirement_ids": [
+      "KAT2-C-13"
+    ],
+    "given": "Browser requests global control endpoint through app descriptor.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "Descriptor contains only safe presentation fields; privileged endpoint not exposed.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-14",
+    "requirement_ids": [
+      "KAT2-C-14"
+    ],
+    "given": "Restore metadata after a failed deployment while rights have changed.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "Current policy verified; stale grants not restored; outbox replay deduplicated.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "QC-C-15",
+    "requirement_ids": [
+      "KAT2-C-15"
+    ],
+    "given": "Integrated workflow has worse overhead and recovery than baseline.",
+    "when": "Execute a scoped negative or recovery scenario under the named deployment profile.",
+    "then": "Evidence retained; report contradicting hypothesis; no forced positive score.",
+    "evidence": [
+      "redacted operation trace",
+      "state before and after",
+      "owner receipt or explicit denial",
+      "test environment and dependency digests"
+    ],
+    "status": "NOT_RUN"
+  }
+]

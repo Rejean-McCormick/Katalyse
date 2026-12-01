@@ -1,0 +1,5 @@
+# Katalyse development contract
+
+Read `docs/README.md`, `docs/02_INVARIANTS.md`, and `docs/ai/AI_CONTEXT.md`. The v2.0 domain catalog and OpenAPI own native wire shapes; do not silently mutate them. Keep Keen Konnect inside Konnaxion and Kintsugi a methodology. No legacy compatibility. Never substitute demo identities, receipts, data, or validation for owner evidence. External integrations need bilateral adoption and tests. Preserve revisions and atomic outbox, scope all operations, and separate computation, capture, review, recognition and publication. See `IMPLEMENTATION_STATUS.md` for delivered behavior versus target.
+
+The v0.2 supplemental workbench API does not supersede the v2.0 native contract. Read `docs/implementation/V02_WORKBENCH.md`. Local workbench jobs, corpus copies and notes are not canonical Stockage objects. Keep local pipeline tools bounded and avoid arbitrary user code. Do not promote an assembly, connector or owner bridge from candidate/local-test to admitted without owner qualification. Use a clean dev database for schema changes; do not delete an existing user's data.

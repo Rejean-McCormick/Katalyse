@@ -1,0 +1,246 @@
+{
+  "schema": "katalyse.qualification-cases/1.0",
+  "status": "NOT_RUN",
+  "cases": [
+    {
+      "id": "Q01",
+      "title": "Project authority",
+      "fixture": "Two launches with same verified project",
+      "action": "Open workspace twice; attempt local membership change",
+      "expected": "One workspace; owner remains authoritative; mutation denied",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q02",
+      "title": "Cross-scope isolation",
+      "fixture": "Two tenants and two WorldReleases",
+      "action": "Attempt direct ID, list, subscription, capture and export from wrong scope",
+      "expected": "No resource or metadata leak; owner context verified",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q03",
+      "title": "Unified workspace",
+      "fixture": "Project with all Studios enabled",
+      "action": "Switch among eight Studios and back to admin",
+      "expected": "Same project reference, context and linked revisions; no duplicated project",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q04",
+      "title": "Protocol amendments",
+      "fixture": "Approved protocol revision 1",
+      "action": "Amend and run revision 2; inspect earlier run",
+      "expected": "Old run pins v1; v2 has review and reason",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q05",
+      "title": "Engineering traceability",
+      "fixture": "Two requirements and design revisions",
+      "action": "Run verification; revise design",
+      "expected": "Old evidence remains linked; missing/new verification explicit",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q06",
+      "title": "Laboratory trace",
+      "fixture": "Authorized synthetic experiment",
+      "action": "Record observation, deviation and correction; attempt unapproved start",
+      "expected": "Original retained; correction linked; unsafe/unapproved start blocked",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q07",
+      "title": "Fabrication trace",
+      "fixture": "Design and BOM pinned",
+      "action": "Record lot substitution, build and failed inspection",
+      "expected": "As-built differs explicitly; failure retained",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q08",
+      "title": "Computational replay",
+      "fixture": "Small open synthetic dataset and pinned environment",
+      "action": "Run twice in clean environment",
+      "expected": "Outputs within declared tolerance; input/tool digests recorded",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q09",
+      "title": "Unknown execution outcome",
+      "fixture": "Admitted test scheduler",
+      "action": "Inject timeout after owner commit; retry and reconcile",
+      "expected": "One effect; final only on verified receipt",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q10",
+      "title": "Independent review",
+      "fixture": "Claim v1 and conflicting reviewer",
+      "action": "Attempt self-approval; independent review; revise claim",
+      "expected": "Self-approval denied when required; review pinned to v1",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q11",
+      "title": "Negative replication",
+      "fixture": "Published test manifest and independent attempt",
+      "action": "Produce incompatible result under declared comparison",
+      "expected": "Separate evidence and outcome; original not overwritten",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q12",
+      "title": "Corpus access isolation",
+      "fixture": "Allowed and denied sources",
+      "action": "Query, snippets, facets and result hydration across scopes",
+      "expected": "No denied text/count leak; explicit status",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q13",
+      "title": "Rights withdrawal",
+      "fixture": "Previously admitted corpus snapshot",
+      "action": "Revoke redistribution; attempt export and reindex",
+      "expected": "Restricted bytes excluded; lawful provenance retained",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q14",
+      "title": "Booking conflict",
+      "fixture": "Exclusive resource and two requests",
+      "action": "Concurrent reservation requests",
+      "expected": "Only one confirmed owner receipt; other conflict",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q15",
+      "title": "Revocation at execution",
+      "fixture": "Approved reservation then access revoked",
+      "action": "Attempt start and hazardous effect without custodian authorization",
+      "expected": "Blocked; booking does not override policy or safety",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q16",
+      "title": "Representation vs identity",
+      "fixture": "Owner-approved logical artifact with two representations",
+      "action": "Repack and compare commitments",
+      "expected": "Byte digest may change; logical identity preserved under owner contract",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q17",
+      "title": "Incompatible artifact profile",
+      "fixture": "Portable v6 profile and unsupported native extension",
+      "action": "Attempt transfer without mapping, then qualified mapping if supported",
+      "expected": "Unsupported rejected; any permitted mapping explicitly records loss",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q18",
+      "title": "Assembly admission",
+      "fixture": "Candidate without license/identity evidence",
+      "action": "Attempt admission then qualify fixture",
+      "expected": "Unqualified disabled; admitted only under exact profile/digest",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q19",
+      "title": "Portability",
+      "fixture": "Sealed manifest with restricted dependency",
+      "action": "Export/import into isolated receiver",
+      "expected": "Permitted contents verify; missing/denied explicit; no false replay claim",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q20",
+      "title": "Capability trajectory",
+      "fixture": "Baseline and follow-up evidence with growing dependency",
+      "action": "Record observations, missing dimension and disruption",
+      "expected": "Separate vectors; no inferred inverse or scalar; missing not zero",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q21",
+      "title": "Policy and cache revocation",
+      "fixture": "Authorized projection then revoked decision",
+      "action": "Read stale cache; policy outage; attempt export",
+      "expected": "No new sensitive action; invalidated projection and safe status",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q22",
+      "title": "Sandbox and ethical gates",
+      "fixture": "Untrusted test job and missing required approval",
+      "action": "Attempt host access, unauthorized network and prohibited run",
+      "expected": "No host/secret leakage; approval and bounds enforced",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q23",
+      "title": "Commit/outbox atomicity",
+      "fixture": "Fault injection and repeated command",
+      "action": "Rollback local mutation; replay same/different payload",
+      "expected": "No committed event on rollback; one effect; conflict on differing payload",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q24",
+      "title": "Bilateral profile qualification",
+      "fixture": "Pinned owner contract assets",
+      "action": "Run valid/invalid/stale cases against both sides and real staging transport",
+      "expected": "Exact digest, scope and receipt match; no implicit schema translation",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q25",
+      "title": "Multilingual invariance",
+      "fixture": "Six UI locale fixtures and semantic fallback cases",
+      "action": "Change locale, test missing/denied/no-nb/nn and export",
+      "expected": "Stable IDs/revision/policy; correct fallback/source provenance",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q26",
+      "title": "Release and activation",
+      "fixture": "Signed test release set and measured host fixture",
+      "action": "Tamper image or expiry; try activation without admission",
+      "expected": "Denied; verdict, authorization, admission and activation distinct",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q27",
+      "title": "Restore and recovery",
+      "fixture": "Backup with pending capture and stale authorization",
+      "action": "Restore and reconcile with Stockage",
+      "expected": "No reissued side effect; fresh authorization; exact refs verified",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q28",
+      "title": "Vertical scientific slice",
+      "fixture": "Two authorized teams and synthetic open dataset",
+      "action": "Discover, pin, research, run, capture, review, release, replay",
+      "expected": "End-to-end owner receipts, reproducibility and independent review evidence",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q29",
+      "title": "Institutional resilience",
+      "fixture": "Two institutions and explicit sharing agreement",
+      "action": "Disconnect one owner; continue permitted work; reconnect and reconfigure",
+      "expected": "No fabricated access; local permitted work and explicit terminal dependencies",
+      "verdict": "NOT_RUN"
+    },
+    {
+      "id": "Q30",
+      "title": "Native command schema",
+      "fixture": "Valid command and malformed variants",
+      "action": "Validate missing/extra fields, unknown action, stale revision",
+      "expected": "Invalid rejected before effect; valid guarded transition only",
+      "verdict": "NOT_RUN"
+    }
+  ]
+}
