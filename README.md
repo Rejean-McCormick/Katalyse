@@ -79,3 +79,8 @@ node --check frontend/workbench.js
 ## Knowledge loop
 
 Open **Knowledge loop** in the default UI after creating a workspace. Start an intention, use the Studios, select evidence IDs, prepare destination proposals, sign in as the independent reviewer, review the exact digest and download the JSON return candidate. It is not dispatched to Keen Konnect. Use the reviewed cycle ID to start a successor. [Canonical loop specification](docs/foundations/KNOWLEDGE_RETURN_LOOP.md).
+
+
+## Facet adoption candidate — 2026-12-11
+
+The default no-build UI uses the kOA Facet web family. See [adoption note](docs/implementation/FACET_ADOPTION_2026-12-11.md). The React client remains experimental; all backend boundaries and startup instructions are unchanged.

@@ -9,6 +9,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.openapi.utils import get_openapi
 from .workbench_api import install_workbench
 from .loop_api import install_loop
+from .integrations.katalyse_ik import install as install_katalyse_ik
 from .integrations.ik import catalog as ik_catalog
 from .catalog import ROOT,OPENAPI,CATALOG,SCHEMAS,ENTITIES
 from .security import authenticate,Fault
@@ -93,6 +94,7 @@ def create_app(service=None):
     def ik_profiles(request:Request):authenticate(request.headers.get('authorization'));return ik_catalog()
     install_workbench(app,service)
     install_loop(app,service)
+    install_katalyse_ik(app,service)
     install_demo_routes(app,service)
     install_projection_routes(app,service)
     app.mount('/static',StaticFiles(directory=ROOT/'frontend'),name='static')

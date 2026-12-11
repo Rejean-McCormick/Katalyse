@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "profile": "katalyse",
+  "authority": "Rejean-McCormick/kOA-UI_Design-Definition",
+  "selectedDesign": "Facet",
+  "selectedVisualVersion": "0.8.0",
+  "designPackage": "0.9.4",
+  "designRevision": null,
+  "designSnapshot": "znapshot_kOA-UI_Design-Definition_12101935.zip",
+  "designSnapshotSha256": "918c1eaf0d49b358f5f4306cfb4eb9ba5dab688f0a28e5bdaacde1b6f29f462b",
+  "activation": "source-integrated-runtime-pending",
+  "family": "facet-web",
+  "appearanceScope": null,
+  "artifacts": {
+    "tokens.css": "f9fc93167353df44a577c1a85aff58947da1d94254c071f3e60b6adabb8fef92",
+    "facet-shared.css": "d79ef206649bb8189196d63e6d758b83bfe9f07e2db7eeedab62293c4620cde5"
+  },
+  "publication": {
+    "mode": "pending-visibility-and-pages-review",
+    "enabled": false
+  }
+}

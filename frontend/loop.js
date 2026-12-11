@@ -10,4 +10,4 @@ render=async function(){
  if(r.state==='prepared'){const [l,i]=input('Independent review comment','','textarea');card.append(l,button('Approve as return candidate',async()=>{await api(path+'/review','POST',{decision:'approve',comment:i.value,projection_digest:r.projection_digest},r.revision);await render()}),button('Request changes',async()=>{await api(path+'/review','POST',{decision:'request_changes',comment:i.value,projection_digest:r.projection_digest},r.revision);await render()}));}
  if(r.state==='reviewed')card.append(button('Download return candidate (not dispatched)',async()=>{const b=await api(path+'/return-package');downloadBlob(new Blob([pretty(b)],{type:'application/json'}),'return-candidate-'+r.id+'.json')}));card.append(button('History',async()=>card.append(el('pre',pretty(await api(path+'/history'))))));host.append(card)}
 };
-const oldLoopNav=drawNav;drawNav=function(){oldLoopNav();$('nav').append(button('Knowledge loop',()=>{studio='loop';return render()},studio==='loop'?'active':''))};
+// Knowledge loop is registered in the common navigation in app.js.

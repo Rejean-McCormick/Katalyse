@@ -40,3 +40,8 @@ This is a substantially expanded local workbench, not the completed target descr
 ## v0.3.0 additive implementation
 
 Eight live cycle API routes, two durable tables, the default UI Knowledge loop, explicit disclosure review, evidence digests, independent local review, immutable history and successor links. 40 tests passed locally in SQLite. Deterministic draft generation from selected evidence metadata and numerical job outputs is implemented; no automated scientific interpretation. No live owner transport, automatic feedback, external receipt qualification or React client update. No Keen Konnect changes.
+
+
+## Facet source integration candidate (2026-12-11)
+
+The default HTML client uses pinned-by-digest shared Facet assets and host-scoped layout. Source, runtime and visual qualification remain separate. No backend, production identity or cross-owner functionality has been added. See [adoption note](docs/implementation/FACET_ADOPTION_2026-12-11.md).
