@@ -1,0 +1,12 @@
+#workspaceCreateDialog { width: min(760px, calc(100% - 24px)); }
+.workspace-studios { border: 0; padding: 0; margin: 20px 0; min-width: 0; }
+.workspace-studios legend { font-weight: 600; margin-bottom: var(--koa-space3); }
+.workspace-studio-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--koa-space2); }
+.workspace-studio-option { display: flex; align-items: flex-start; gap: var(--koa-space3); border: 1px solid var(--koa-line); border-radius: var(--koa-facet-control-radius); padding: var(--koa-space3); cursor: pointer; }
+.workspace-studio-option input { flex: none; margin: 3px 0 0; }
+.workspace-studio-option strong, .workspace-studio-option small { display: block; }
+.workspace-studio-option small { margin-top: 4px; font-weight: 400; }
+.workspace-studio-option:has(input:checked) { background: var(--koa-selection); border-color: var(--koa-control-line); }
+.workspace-form-error { color: var(--koa-status-danger); margin: 0; }
+.workspace-form-error:empty { display: none; }
+@media (max-width: 600px) { .workspace-studio-grid { grid-template-columns: 1fr; } }

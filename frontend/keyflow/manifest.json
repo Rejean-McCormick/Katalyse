@@ -1,0 +1,9 @@
+{
+  "name": "KeyFlow",
+  "version": "0.1.0",
+  "origin": "User's local KeyFlow prototype; pinned engine only",
+  "entry": "engine.mjs",
+  "sha256": "f5cf15d5d4eebc6d2473fecaf320b6144a33c5cd04833f45ea2c0ce62d8f262a",
+  "role": "Local draft scalar form validation, not an owner authority",
+  "license": "See LICENSE.md. Private project integration; no third-party redistribution permission implied."
+}

@@ -63,3 +63,7 @@ This update supersedes abbreviated domain and API definitions in the original 1.
 ## User-decided architecture update — v0.3.0
 
 [Recursive knowledge return loop](foundations/KNOWLEDGE_RETURN_LOOP.md) takes precedence over older statements about upstream refactoring or unidirectional integration. Existing v2.0 specifications remain in force where consistent.
+
+
+<!-- ekoh-cloture-20261215 -->
+- [EkoH/FakePlant — état de qualification du 15 décembre 2026](implementation/FAKEPLANT_CLOTURE_2026-12-15.md)

@@ -27,7 +27,7 @@ def install(app,service):
             if op=="intake":
                 body=verify(data["packet"],"konnaxion");e=body["envelope"];check(e);d=e["data"]
                 need(e["profile"]["id"]=="katalyse.context.intake" and e["correlation_id"]==lane and e["authority"]["claims"]==["mandate:"+lane],"Invalid intake")
-                context=body["context"];need(digest(context["context"])==context["digest"]==d["context_digest"] and {k:context["context"][k] for k in SCOPE}==SCOPE and digest(body["intention"])==d["intention_digest"],"Intake digest mismatch")
+                context=body["context"];need(digest(context["context"])==context["digest"]==d["context_digest"] and {k:context["context"][k] for k in scope()}==scope() and digest(body["intention"])==d["intention_digest"],"Intake digest mismatch")
                 with service.engine.begin() as c:
                     prior=read(c,"intake")
                     if prior:

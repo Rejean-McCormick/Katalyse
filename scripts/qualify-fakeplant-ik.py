@@ -5,7 +5,7 @@ from urllib.request import Request,build_opener,ProxyHandler,HTTPRedirectHandler
 from urllib.parse import urljoin,urlsplit
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"backend"))
-from katalyse.integrations.katalyse_ik_common import SCOPE,check,digest,fingerprint,validator
+from katalyse.integrations.katalyse_ik_common import SCOPE,digest,fingerprint,validator
 ORIGIN="http://127.0.0.1:21131"
 BASE=ORIGIN+"/api/u/fakeplant/w/fp-electromecanique-informatique/keenkonnect/"
 PREFIX="Katalyse-IK-dev-v1:"
@@ -16,6 +16,15 @@ def packet(p,issuer,lane):
     # Cannot independently authenticate destroyed ephemeral MAC keys.
     need(set(p)=={"lane","issuer","body","mac"} and p["lane"]==lane and p["issuer"]==issuer and re.fullmatch("[a-f0-9]{64}",p["mac"]) is not None,"Malformed historical packet")
     return p["body"]
+def historical_check(e):
+    # This verifier is for persisted evidence only. The runtime check(e)
+    # requires the live lane and its ephemeral keys. Do not recreate them.
+    v=validator()  # independently verifies pinned IK contracts/runtime
+    try:v.validate_envelope(e)
+    except Exception as exc:raise ValueError("Historical IK envelope rejected") from exc
+    need(e["data"]["scope"]==SCOPE,"Historical project scope mismatch")
+    return v
+
 def validate(r,p):
     need(r["status"]=="PASS" and r["world"]==SCOPE["world"] and r["release"]==132 and r["project_id"]==4,"Wrong report scope")
     need(all(r[k]=="PASS" for k in ("intake","return","feedback","replay")) and all(r[k] is True for k in ("author_review_denied","tampered_signature_rejected","expired_lane_rejected")) and all(r[k] is False for k in ("production_admitted","active_index_changed","canonical_artifact")),"Wrong reported qualification")
@@ -23,7 +32,7 @@ def validate(r,p):
     pairs=[("intake","konnaxion","katalyse.context.intake"),("return","katalyse","katalyse.return.submit"),("feedback","konnaxion","katalyse.feedback.submit")]
     result={}
     for k,source,profile in pairs:
-        b=packet(p[k],source,lane);e=b["envelope"];v=check(e)
+        b=packet(p[k],source,lane);e=b["envelope"];v=historical_check(e)
         need(e["profile"]["id"]==profile and e["correlation_id"]==lane and e["authority"]["claims"]==["mandate:"+lane] and e["data"]["context_digest"]==r["context_digest"],"Envelope scope mismatch")
         receipt=packet(p[k+"_receipt"],"katalyse" if source=="konnaxion" else "konnaxion",lane)
         need(receipt["envelope"]==e and len(receipt["receipts"])==2,"Receipt missing")
@@ -96,5 +105,7 @@ def main():
         print("KATALYSE_IK_DEV_READBACK_PASS: 3 profile exchanges, 6 bound receipts, 2 owner stores, no duplicates; MAC evidence historical only; no production admission")
         return 0
     except Exception as e:
-        print("KATALYSE_IK_DEV_READBACK_FAIL: "+(str(e) if type(e) is ValueError else type(e).__name__));return 1
+        from urllib.error import HTTPError
+        detail=str(e) if type(e) is ValueError else ("HTTP "+str(e.code) if isinstance(e,HTTPError) else type(e).__name__)
+        print("KATALYSE_IK_DEV_READBACK_FAIL: "+detail);return 1
 if __name__=="__main__":raise SystemExit(main())

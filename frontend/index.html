@@ -1,6 +1,46 @@
-<!doctype html><html lang="en" class="koa-facet koa-katalyse" data-koa-theme="light" data-koa-app="katalyse"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Katalyse | Workbench</title><script src="/static/facet-theme.js"></script><link rel="stylesheet" href="/static/facet/tokens.css"><link rel="stylesheet" href="/static/facet/facet-shared.css"><link rel="stylesheet" href="/static/style.css"></head><body>
-<header class="shell"><div class="brand"><span class="brand-symbol brand-symbol-logo" aria-hidden="true"><img src="/static/facet/logo-k.svg" alt="" width="64" height="29"></span><span><b>Katalyse</b><small>Research · Engineering · Innovation</small></span></div><div class="top-actions"><span class="pill">Local demo</span><label class="theme-control" for="facet-theme"><span>Appearance</span><select id="facet-theme" aria-label="Appearance"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><button id="signout" class="facet-action" hidden>Sign out</button></div></header>
-<section id="login" class="login"><div class="login-intro"><p class="facet-eyebrow">Research and engineering workbench</p><h1 class="facet-display">From distributed knowledge to collective capability.</h1><p class="facet-lead">A shared workspace for research, engineering, laboratory work, analysis and validation.</p><div class="login-features" aria-label="Workbench capabilities"><span>8 Studios</span><span>27 specialized tools</span><span>Evidence-linked revisions</span></div></div><div class="login-panel facet-surface"><h2 class="facet-title">Open your workbench</h2><p class="muted">Local demo · Use the researcher or reviewer token printed by the startup script.</p><form id="loginForm"><label for="token">Demo bearer token</label><input type="password" id="token" required autocomplete="off"><button class="primary facet-action" data-primary>Open workbench</button></form><p id="loginError" role="alert"></p><p class="facet-meta">Production identity and policy authority are not connected.</p></div></section>
-<div id="workbench" hidden><aside class="workspace-sidebar" aria-label="Workspace navigation"><p class="eyebrow">WORKSPACE</p><select id="workspace" aria-label="Workspace"></select><button id="newWorkspace" class="facet-action">＋ New demo workspace</button><nav id="nav" aria-label="Workbench sections"></nav><p class="eyebrow">INTEGRATIONS</p><div id="deps" class="muted">External owners unqualified</div><a href="/api/docs" target="_blank" rel="noopener">Native API contract ↗</a></aside><main id="main-content"><div id="notice" role="status" hidden></div><div class="pagehead"><div><div id="crumb" class="eyebrow"></div><h1 id="title">Overview</h1><p id="subtitle"></p></div><button id="refresh" class="facet-action">Refresh</button></div><div id="content"></div></main></div>
-<dialog id="editor" aria-labelledby="editorTitle"><form id="editorForm"><div class="dialoghead"><h2 id="editorTitle"></h2><button type="button" id="closeEditor" aria-label="Close">×</button></div><p id="editorInfo"></p><div id="fields"></div><div class="actions"><button type="button" id="cancelEditor">Cancel</button><button class="primary facet-action" data-primary type="submit">Save</button></div><p id="editorError" role="alert"></p></form></dialog>
-<script src="/static/app.js" defer></script><script src="/static/workbench.js" defer></script><script src="/static/loop.js" defer></script></body></html>
+<!doctype html>
+<html lang="en" class="koa-facet koa-katalyse" data-koa-theme="light" data-koa-app="katalyse">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Katalyse | Workbench</title>
+  <script src="/static/facet-theme.js"></script>
+  <link rel="stylesheet" href="/static/facet/tokens.css"><link rel="stylesheet" href="/static/facet/facet-shared.css">
+  <link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/workspace-form.css"><link rel="stylesheet" href="/static/structured-forms.css">
+  <link rel="stylesheet" href="/static/workbench-shell.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to workspace content</a>
+  <header class="shell">
+    <div class="shell-start">
+      <button type="button" id="navToggle" class="facet-action nav-toggle" aria-controls="workspaceSidebar" aria-expanded="true" hidden>Menu</button>
+      <div class="brand" aria-label="Katalyse">
+        <span class="brand-mark" aria-hidden="true"><span id="logoFallback">K</span><img id="brandLogo" src="/static/facet/logo-k.svg" alt="" hidden></span>
+        <span><b>Katalyse</b><small>Research & engineering workbench</small></span>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span class="runtime-label" title="Local working environment; external owner effects are not qualified">Local demo</span>
+      <label class="theme-control" for="facet-theme"><span>Appearance</span><select id="facet-theme" aria-label="Appearance"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+      <button id="signout" class="facet-action" hidden>Sign out</button>
+    </div>
+  </header>
+  <section id="login" class="login">
+    <div class="login-intro"><h1 class="facet-display">Research, engineering and knowledge work in one workspace.</h1><p class="facet-lead">Plan your work, run local tools, organize evidence and prepare results for review.</p></div>
+    <div class="login-panel facet-surface"><h2 class="facet-title">Open your workbench</h2><p class="muted">The local launcher signs you in automatically. For manual access, use the token printed by the startup script.</p><form id="loginForm"><label for="token">Local bearer token</label><input type="password" id="token" required autocomplete="off"><button class="primary facet-action" data-primary>Open workbench</button></form><p id="loginError" role="alert"></p><p class="facet-meta">Production identity and policy authority are not connected.</p></div>
+  </section>
+  <div id="workbench" hidden>
+    <aside id="workspaceSidebar" class="workspace-sidebar" aria-label="Workspace navigation">
+      <div class="workspace-switch"><label for="workspace">Workspace</label><select id="workspace" aria-label="Workspace"></select><button id="newWorkspace" class="facet-action">＋ New workspace</button></div>
+      <nav id="nav" aria-label="Workbench sections"></nav>
+      <details class="integration-details"><summary>Integration status</summary><div id="deps" class="muted">External owners unqualified</div><a href="/api/docs" target="_blank" rel="noopener">Native API contract ↗</a></details>
+    </aside>
+    <main id="main-content" tabindex="-1">
+      <div id="notice" role="status" hidden></div>
+      <div class="pagehead"><div class="page-heading"><div id="crumb" class="eyebrow"></div><h1 id="title" tabindex="-1">Overview</h1><p id="subtitle"></p></div><div class="page-actions"><button id="refresh" class="facet-action">Refresh</button></div></div>
+      <div id="panelNav" hidden></div>
+      <div id="content" aria-live="off"></div>
+    </main>
+  </div>
+  <dialog id="editor" aria-labelledby="editorTitle"><form id="editorForm"><div class="dialoghead"><h2 id="editorTitle"></h2><button type="button" id="closeEditor" aria-label="Close">×</button></div><p id="editorInfo"></p><div id="fields"></div><p id="editorError" role="alert"></p><div class="actions"><button type="button" id="cancelEditor">Cancel</button><button class="primary facet-action" data-primary type="submit">Save</button></div></form></dialog>
+  <script src="/static/shell-model.js" defer></script><script src="/static/app.js" defer></script><script src="/static/records.js" defer></script><script src="/static/workbench.js" defer></script><script src="/static/loop.js" defer></script><script src="/static/workspace-form.js" defer></script><script type="module" src="/static/structured-forms.mjs"></script>
+</body>
+</html>
