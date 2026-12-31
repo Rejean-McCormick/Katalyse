@@ -6,3 +6,7 @@
 *.cmd text eol=crlf
 *.ps1 text eol=crlf
 # END GITSINK OVERLAY 9.1
+
+# These checked-in bytes are hashed by the IK and KeyFlow integration checks.
+contracts/upstream/interaction-kernel/**/*.json text eol=lf
+frontend/keyflow/engine.mjs text eol=lf
