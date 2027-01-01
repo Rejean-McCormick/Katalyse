@@ -11,7 +11,7 @@
 
 ## Katalyse target adoption
 
-Retain Keen Konnect checks inside KonnaxionDiag, adapt them to greenfield implementation and permissions. Katalyse native tests cover its own boundaries; kOADiag orchestrates ecosystem scenarios. Do not move existing Konnaxion controls merely because the extension exists. Validate security gate against actual implementation and no fake pass when a path disappears.
+Retain Keen Konnect checks inside KonnaxionDiag, adapt them to greenfield implementation and permissions. Katalyse native tests cover its own boundaries; kOA-Diag orchestrates ecosystem scenarios. Do not move existing Konnaxion controls merely because the extension exists. Validate security gate against actual implementation and no fake pass when a path disappears.
 
 ## Required owner packet
 

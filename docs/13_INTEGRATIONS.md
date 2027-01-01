@@ -21,7 +21,7 @@ Katalyse consumes owner contracts; it cannot declare a new upstream interface me
 | KonnectED / Ékole / UCKK | Link learning/transmission opportunities and owner-approved handoff | No educational state duplication |
 | kOA Spaces | Product discovery and composition | Standalone product remains operable within dependencies |
 | Capsule Manager | Package, install, launch and lifecycle metadata | Product owns UX; no admission bypass |
-| kOADiag / KonnaxionDiag | Qualification observation and assurance evidence | No diagnostic authority over business state |
+| kOA-Diag / KonnaxionDiag | Qualification observation and assurance evidence | No diagnostic authority over business state |
 
 ## IK and Kristal alignment
 
@@ -44,7 +44,7 @@ For each direction, record purpose, owner repo and commit, schema/profile IDs an
 | Konnaxion Worlds | Keep Keen Konnect World-scoped; explicit external Katalyse context and isolation tests; no extraction of Keen Konnect tables |
 | kOA Digital Ecosystem | C0 inventory, authority/contract maps, OIDC profile, ports, product registration |
 | Interaction Kernel | Only genuinely required owner-approved profiles/adapters; no generic CRUD bus |
-| kOADiag | C0-derived inventory, native validations and bilateral journeys |
+| kOA-Diag | C0-derived inventory, native validations and bilateral journeys |
 | KonnaxionDiag | Extend native Keen Konnect checks, no transfer of entire module assurance |
 | Capsule Manager / kOA Spaces | Product descriptor and composition readiness; change generic engine only if contract gap demonstrated |
 | Universe Worlds Manager | No change unless product-context configuration actually requires one |

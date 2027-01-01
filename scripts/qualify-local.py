@@ -1,4 +1,4 @@
-"""kOADiag native entry point. Never uses the operator's database or public search."""
+"""kOA-Diag native entry point. Never uses the operator's database or public search."""
 import os,sys,subprocess,tempfile,re
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]

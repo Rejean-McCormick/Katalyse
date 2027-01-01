@@ -11,7 +11,7 @@ Qualification is scoped evidence on exact source revision, deployment profile, o
 5. End-to-end product journey: actual authorized project context, capture, review and independent reproduction.
 6. Operational/host qualification: measured release, admission, restore, load, failure injection and profile readiness.
 
-Local tests do not prove bilateral or live behavior. Mocked services are clearly labeled; test fixtures use synthetic or permitted public data. kOADiag observes native and cross-owner evidence; KonnaxionDiag retains its applicable product assurance. Owner adoption and release authorization remain separate from testing.
+Local tests do not prove bilateral or live behavior. Mocked services are clearly labeled; test fixtures use synthetic or permitted public data. kOA-Diag observes native and cross-owner evidence; KonnaxionDiag retains its applicable product assurance. Owner adoption and release authorization remain separate from testing.
 
 ## Requirements traceability
 

@@ -1,6 +1,6 @@
 # Cross-repository qualification
 
-**Upstream owner:** `kOADiag`. **Adoption status:** target consumer design; production unqualified.
+**Upstream owner:** `kOA-Diag`. **Adoption status:** target consumer design; production unqualified.
 
 ## Source-backed boundary
 
